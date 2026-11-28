@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-11-27 23:47:19 JST / 実行ID: 2026-11-27-234719</div>
+<div class="meta-line">最終更新: 2026-11-28 22:14:58 JST / 実行ID: 2026-11-28-221458</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| JP | [1605.T](reports/2026-11-27/234719/1605_T.md) / [企業研究](research/1605_T.md) | Inpex Corporation | 100 | 100 | 100 | 7.73 | 341.00% | 0.78 | 11.17% | 有望 |
-| US | [ORCL](reports/2026-11-27/234719/ORCL.md) / [企業研究](research/ORCL.md) | Oracle Corporation | 100 | 90 | 96 | 16.79 | 193.00% | 5.24 | 41.19% | 有望 |
-| JP | [8306.T](reports/2026-11-27/234719/8306_T.md) / [企業研究](research/8306_T.md) | Mitsubishi UFJ Financial Group, Inc. | 100 | 90 | 96 | 13.08 | 334.00% | 1.58 | 9.55% | 有望 |
-| US | [ADBE](reports/2026-11-27/234719/ADBE.md) / [企業研究](research/ADBE.md) | Adobe Inc. | 100 | 75 | 91 | 13.11 | 0.00% | 7.80 | 61.90% | 有望 |
-| US | [AVGO](reports/2026-11-27/234719/AVGO.md) / [企業研究](research/AVGO.md) | Broadcom Inc. | 100 | 75 | 91 | 39.89 | 86.00% | 14.96 | 44.25% | 有望 |
-| JP | [7267.T](reports/2026-11-27/234719/7267_T.md) / [企業研究](research/7267_T.md) | Honda Motor Co., Ltd. | 100 | 75 | 91 | - | 396.00% | 0.57 | -1.15% | 有望 |
-| JP | [4063.T](reports/2026-11-27/234719/4063_T.md) / [企業研究](research/4063_T.md) | Shin-Etsu Chemical Co., Ltd. | 90 | 80 | 88 | 20.78 | 210.00% | 2.27 | 11.75% | 有望 |
-| US | [UBER](reports/2026-11-27/234719/UBER.md) / [企業研究](research/UBER.md) | Uber Technologies, Inc. | 100 | 50 | 82 | 39.19 | 0.00% | 4.91 | 12.33% | 有望 |
-| US | [PLTR](reports/2026-11-27/234719/PLTR.md) / [企業研究](research/PLTR.md) | Palantir Technologies Inc. | 100 | 50 | 82 | 121.25 | 0.00% | 36.94 | 40.91% | 有望 |
-| JP | [9020.T](reports/2026-11-27/234719/9020_T.md) / [企業研究](research/9020_T.md) | East Japan Railway Company | 30 | 90 | 62 | 18.51 | 215.00% | 1.44 | 8.22% | 監視 |
+| US | [QCOM](reports/2026-11-28/221458/QCOM.md) / [企業研究](research/QCOM.md) | QUALCOMM Incorporated | 100 | 100 | 100 | 14.12 | 205.00% | 6.32 | 52.81% | 有望 |
+| US | [IBM](reports/2026-11-28/221458/IBM.md) / [企業研究](research/IBM.md) | International Business Machines Corporation | 100 | 90 | 96 | 21.17 | 272.00% | 6.60 | 34.77% | 有望 |
+| JP | [3382.T](reports/2026-11-28/221458/3382_T.md) / [企業研究](research/3382_T.md) | Seven & i Holdings Co., Ltd. | 100 | 90 | 96 | 17.51 | 274.00% | 1.34 | 8.08% | 有望 |
+| JP | [9432.T](reports/2026-11-28/221458/9432_T.md) / [企業研究](research/9432_T.md) | NTT, Inc. | 100 | 90 | 96 | 14.70 | 320.00% | 1.38 | 9.75% | 有望 |
+| JP | [8411.T](reports/2026-11-28/221458/8411_T.md) / [企業研究](research/8411_T.md) | Mizuho Financial Group, Inc. | 100 | 90 | 96 | 12.93 | 260.00% | 1.66 | 13.08% | 有望 |
+| JP | [2914.T](reports/2026-11-28/221458/2914_T.md) / [企業研究](research/2914_T.md) | Japan Tobacco Inc. | 100 | 90 | 96 | 16.90 | 236.00% | 2.49 | 14.66% | 有望 |
+| US | [AAPL](reports/2026-11-28/221458/AAPL.md) / [企業研究](research/AAPL.md) | Apple Inc. | 100 | 75 | 91 | 39.93 | 30.00% | 46.49 | 142.26% | 有望 |
+| JP | [4307.T](reports/2026-11-28/221458/4307_T.md) / [企業研究](research/4307_T.md) | Nomura Research Institute, Ltd. | 100 | 75 | 91 | 168.54 | 138.00% | 9.68 | 5.12% | 有望 |
+| US | [ABNB](reports/2026-11-28/221458/ABNB.md) / [企業研究](research/ABNB.md) | Airbnb, Inc. | 100 | 55 | 84 | 32.28 | 0.00% | 11.33 | 35.79% | 有望 |
+| US | [INTC](reports/2026-11-28/221458/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.65 | -9.62% | 有望 |
