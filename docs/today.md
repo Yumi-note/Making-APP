@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-02 13:16:28 JST / 実行ID: 2026-12-02-131628</div>
+<div class="meta-line">最終更新: 2026-12-02 13:19:15 JST / 実行ID: 2026-12-02-131915</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [PYPL](reports/2026-12-02/131628/PYPL.md) / [企業研究](research/PYPL.md) | PayPal Holdings, Inc. | 100 | 100 | 100 | 11.38 | 94.00% | 2.56 | 23.82% | 有望 |
-| US | [PEP](reports/2026-12-02/131628/PEP.md) / [企業研究](research/PEP.md) | PepsiCo, Inc. | 100 | 90 | 96 | 17.88 | 419.00% | 8.64 | 52.19% | 有望 |
-| JP | [2914.T](reports/2026-12-02/131628/2914_T.md) / [企業研究](research/2914_T.md) | Japan Tobacco Inc. | 100 | 90 | 96 | 17.58 | 226.00% | 2.58 | 14.66% | 有望 |
-| JP | [8411.T](reports/2026-12-02/131628/8411_T.md) / [企業研究](research/8411_T.md) | Mizuho Financial Group, Inc. | 100 | 90 | 96 | 13.28 | 246.00% | 1.75 | 13.08% | 有望 |
-| JP | [6098.T](reports/2026-12-02/131628/6098_T.md) / [企業研究](research/6098_T.md) | Recruit Holdings Co., Ltd. | 100 | 75 | 91 | 38.08 | 15.00% | 13.54 | 39.71% | 有望 |
-| JP | [8035.T](reports/2026-12-02/131628/8035_T.md) / [企業研究](research/8035_T.md) | Tokyo Electron Limited | 100 | 75 | 91 | 49.94 | 181.00% | 9.05 | 33.80% | 有望 |
-| US | [AMZN](reports/2026-12-02/131628/AMZN.md) / [企業研究](research/AMZN.md) | Amazon.com, Inc. | 100 | 65 | 88 | 21.22 | 0.00% | 4.62 | 27.42% | 有望 |
-| JP | [4543.T](reports/2026-12-02/131628/4543_T.md) / [企業研究](research/4543_T.md) | Terumo Corporation | 90 | 75 | 86 | 32.75 | 141.00% | 2.33 | 7.49% | 有望 |
-| US | [ABNB](reports/2026-12-02/131628/ABNB.md) / [企業研究](research/ABNB.md) | Airbnb, Inc. | 100 | 55 | 84 | 33.43 | 0.00% | 11.67 | 35.79% | 有望 |
-| US | [INTC](reports/2026-12-02/131628/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.89 | -9.62% | 有望 |
+| JP | [7203.T](reports/2026-12-02/131915/7203_T.md) / [企業研究](research/7203_T.md) | Toyota Motor Corporation | 100 | 100 | 100 | 9.78 | 290.00% | 1.07 | 11.58% | 有望 |
+| JP | [9104.T](reports/2026-12-02/131915/9104_T.md) / [企業研究](research/9104_T.md) | Mitsui O.S.K. Lines, Ltd. | 100 | 100 | 100 | 8.58 | 314.00% | 0.78 | 9.66% | 有望 |
+| JP | [1605.T](reports/2026-12-02/131915/1605_T.md) / [企業研究](research/1605_T.md) | Inpex Corporation | 100 | 100 | 100 | 7.80 | 322.00% | 0.81 | 11.17% | 有望 |
+| US | [DIS](reports/2026-12-02/131915/DIS.md) / [企業研究](research/DIS.md) | The Walt Disney Company | 100 | 90 | 96 | 23.26 | 153.00% | 2.04 | 9.13% | 有望 |
+| US | [IBM](reports/2026-12-02/131915/IBM.md) / [企業研究](research/IBM.md) | International Business Machines Corporation | 100 | 90 | 96 | 20.93 | 274.00% | 6.56 | 34.77% | 有望 |
+| US | [TWLO](reports/2026-12-02/131915/TWLO.md) / [企業研究](research/TWLO.md) | Twilio Inc. | 100 | 65 | 88 | 23.48 | 0.00% | 3.24 | 14.92% | 有望 |
+| US | [SPOT](reports/2026-12-02/131915/SPOT.md) / [企業研究](research/SPOT.md) | Spotify Technology S.A. | 100 | 50 | 82 | 37.96 | 0.00% | 13.08 | 35.81% | 有望 |
+| US | [AMD](reports/2026-12-02/131915/AMD.md) / [企業研究](research/AMD.md) | Advanced Micro Devices, Inc. | 100 | 50 | 82 | 99.08 | 0.00% | 11.12 | 11.96% | 有望 |
+| JP | [6594.T](reports/2026-12-02/131915/6594_T.md) / [企業研究](research/6594_T.md) | Nidec Corporation | 100 | 50 | 82 | - | 0.00% | 2.38 | -61.33% | 有望 |
+| JP | [9020.T](reports/2026-12-02/131915/9020_T.md) / [企業研究](research/9020_T.md) | East Japan Railway Company | 30 | 90 | 62 | 18.39 | 221.00% | 1.41 | 8.22% | 監視 |
