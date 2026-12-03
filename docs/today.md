@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-03 17:29:25 JST / 実行ID: 2026-12-03-172925</div>
+<div class="meta-line">最終更新: 2026-12-03 17:31:45 JST / 実行ID: 2026-12-03-173145</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| JP | [9101.T](reports/2026-12-03/172925/9101_T.md) / [企業研究](research/9101_T.md) | Nippon Yusen Kabushiki Kaisha | 100 | 100 | 100 | 9.22 | 481.00% | 0.88 | 10.24% | 有望 |
-| US | [CRM](reports/2026-12-03/172925/CRM.md) / [企業研究](research/CRM.md) | Salesforce, Inc. | 100 | 90 | 96 | 16.34 | 91.00% | 3.83 | 19.38% | 有望 |
-| JP | [7751.T](reports/2026-12-03/172925/7751_T.md) / [企業研究](research/7751_T.md) | Canon Inc. | 100 | 90 | 96 | 12.84 | 321.00% | 1.27 | 11.03% | 有望 |
-| JP | [3382.T](reports/2026-12-03/172925/3382_T.md) / [企業研究](research/3382_T.md) | Seven & i Holdings Co., Ltd. | 100 | 90 | 96 | 17.96 | 270.00% | 1.38 | 8.08% | 有望 |
-| JP | [9433.T](reports/2026-12-03/172925/9433_T.md) / [企業研究](research/9433_T.md) | KDDI Corporation | 100 | 90 | 96 | 14.99 | 302.00% | 2.08 | 14.51% | 有望 |
-| US | [NFLX](reports/2026-12-03/172925/NFLX.md) / [企業研究](research/NFLX.md) | Netflix, Inc. | 100 | 65 | 88 | 17.06 | 0.00% | 8.28 | 53.46% | 有望 |
-| JP | [6273.T](reports/2026-12-03/172925/6273_T.md) / [企業研究](research/6273_T.md) | SMC Corporation | 80 | 90 | 86 | 18.57 | 161.00% | 1.84 | 10.53% | 有望 |
-| US | [TSLA](reports/2026-12-03/172925/TSLA.md) / [企業研究](research/TSLA.md) | Tesla, Inc. | 100 | 50 | 82 | 469.64 | 0.00% | 18.92 | 3.84% | 有望 |
-| US | [PANW](reports/2026-12-03/172925/PANW.md) / [企業研究](research/PANW.md) | Palo Alto Networks, Inc. | 100 | 50 | 82 | 830.40 | 0.00% | 13.52 | 2.44% | 有望 |
-| US | [UBER](reports/2026-12-03/172925/UBER.md) / [企業研究](research/UBER.md) | Uber Technologies, Inc. | 100 | 50 | 82 | 38.18 | 0.00% | 4.79 | 12.33% | 有望 |
+| US | [MSFT](reports/2026-12-03/173145/MSFT.md) / [企業研究](research/MSFT.md) | Microsoft Corporation | 100 | 90 | 96 | 24.47 | 82.00% | 7.40 | 34.22% | 有望 |
+| JP | [9984.T](reports/2026-12-03/173145/9984_T.md) / [企業研究](research/9984_T.md) | SoftBank Group Corp. | 100 | 90 | 96 | 15.12 | 35.00% | 1.18 | 9.76% | 有望 |
+| JP | [8316.T](reports/2026-12-03/173145/8316_T.md) / [企業研究](research/8316_T.md) | Sumitomo Mitsui Financial Group, Inc. | 100 | 90 | 96 | 14.77 | 316.00% | 1.53 | 8.11% | 有望 |
+| US | [AMAT](reports/2026-12-03/173145/AMAT.md) / [企業研究](research/AMAT.md) | Applied Materials, Inc. | 100 | 80 | 93 | 27.45 | 64.00% | 10.52 | 43.37% | 有望 |
+| US | [AVGO](reports/2026-12-03/173145/AVGO.md) / [企業研究](research/AVGO.md) | Broadcom Inc. | 100 | 75 | 91 | 41.74 | 76.00% | 16.49 | 44.25% | 有望 |
+| JP | [4502.T](reports/2026-12-03/173145/4502_T.md) / [企業研究](research/4502_T.md) | Takeda Pharmaceutical Company Limited | 100 | 75 | 91 | 332.12 | 286.00% | 1.60 | 0.56% | 有望 |
+| JP | [8766.T](reports/2026-12-03/173145/8766_T.md) / [企業研究](research/8766_T.md) | Tokio Marine Holdings, Inc. | 100 | 75 | 91 | - | 262.00% | 2.15 | 6.32% | 有望 |
+| JP | [4063.T](reports/2026-12-03/173145/4063_T.md) / [企業研究](research/4063_T.md) | Shin-Etsu Chemical Co., Ltd. | 90 | 80 | 88 | 22.79 | 191.00% | 2.49 | 11.75% | 有望 |
+| US | [SHOP](reports/2026-12-03/173145/SHOP.md) / [企業研究](research/SHOP.md) | Shopify Inc. | 100 | 50 | 82 | 87.27 | 0.00% | 14.35 | 16.83% | 有望 |
+| US | [SNOW](reports/2026-12-03/173145/SNOW.md) / [企業研究](research/SNOW.md) | Snowflake Inc. | 100 | 50 | 82 | - | 0.00% | 51.08 | -48.06% | 有望 |
