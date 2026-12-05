@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-04 22:49:52 JST / 実行ID: 2026-12-04-224952</div>
+<div class="meta-line">最終更新: 2026-12-05 22:28:47 JST / 実行ID: 2026-12-05-222847</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [NVDA](reports/2026-12-04/224952/NVDA.md) / [企業研究](research/NVDA.md) | NVIDIA Corporation | 100 | 100 | 100 | 14.91 | 66.00% | 12.55 | 117.36% | 有望 |
-| JP | [9101.T](reports/2026-12-04/224952/9101_T.md) / [企業研究](research/9101_T.md) | Nippon Yusen Kabushiki Kaisha | 100 | 100 | 100 | 9.14 | 472.00% | 0.87 | 10.24% | 有望 |
-| US | [IBM](reports/2026-12-04/224952/IBM.md) / [企業研究](research/IBM.md) | International Business Machines Corporation | 100 | 90 | 96 | 21.24 | 246.00% | 7.20 | 34.77% | 有望 |
-| JP | [3382.T](reports/2026-12-04/224952/3382_T.md) / [企業研究](research/3382_T.md) | Seven & i Holdings Co., Ltd. | 100 | 90 | 96 | 17.70 | 267.00% | 1.36 | 8.08% | 有望 |
-| JP | [7751.T](reports/2026-12-04/224952/7751_T.md) / [企業研究](research/7751_T.md) | Canon Inc. | 100 | 90 | 96 | 12.87 | 315.00% | 1.28 | 11.03% | 有望 |
-| JP | [4568.T](reports/2026-12-04/224952/4568_T.md) / [企業研究](research/4568_T.md) | Daiichi Sankyo Company, Limited | 100 | 90 | 96 | 19.22 | 347.00% | 3.05 | 17.59% | 有望 |
-| US | [CSCO](reports/2026-12-04/224952/CSCO.md) / [企業研究](research/CSCO.md) | Cisco Systems, Inc. | 100 | 80 | 93 | 29.11 | 154.00% | 8.35 | 30.38% | 有望 |
-| JP | [6273.T](reports/2026-12-04/224952/6273_T.md) / [企業研究](research/6273_T.md) | SMC Corporation | 80 | 90 | 86 | 17.79 | 157.00% | 1.77 | 10.53% | 有望 |
-| US | [AMD](reports/2026-12-04/224952/AMD.md) / [企業研究](research/AMD.md) | Advanced Micro Devices, Inc. | 100 | 50 | 82 | 96.40 | 0.00% | 10.82 | 11.96% | 有望 |
-| US | [PANW](reports/2026-12-04/224952/PANW.md) / [企業研究](research/PANW.md) | Palo Alto Networks, Inc. | 100 | 50 | 82 | 818.61 | 0.00% | 13.33 | 2.44% | 有望 |
+| US | [ZM](reports/2026-12-05/222847/ZM.md) / [企業研究](research/ZM.md) | Zoom Communications, Inc. | 100 | 100 | 100 | 8.36 | 111.00% | 2.33 | 28.65% | 有望 |
+| JP | [1605.T](reports/2026-12-05/222847/1605_T.md) / [企業研究](research/1605_T.md) | Inpex Corporation | 100 | 100 | 100 | 7.73 | 324.00% | 0.80 | 11.17% | 有望 |
+| US | [CRM](reports/2026-12-05/222847/CRM.md) / [企業研究](research/CRM.md) | Salesforce, Inc. | 100 | 90 | 96 | 16.49 | 98.00% | 3.86 | 19.03% | 有望 |
+| US | [AMAT](reports/2026-12-05/222847/AMAT.md) / [企業研究](research/AMAT.md) | Applied Materials, Inc. | 100 | 80 | 93 | 25.48 | 66.00% | 9.77 | 43.37% | 有望 |
+| US | [TXN](reports/2026-12-05/222847/TXN.md) / [企業研究](research/TXN.md) | Texas Instruments Incorporated | 100 | 75 | 91 | 36.60 | 215.00% | 13.44 | 39.72% | 有望 |
+| JP | [4307.T](reports/2026-12-05/222847/4307_T.md) / [企業研究](research/4307_T.md) | Nomura Research Institute, Ltd. | 100 | 75 | 91 | 181.94 | 127.00% | 10.45 | 5.12% | 有望 |
+| JP | [4063.T](reports/2026-12-05/222847/4063_T.md) / [企業研究](research/4063_T.md) | Shin-Etsu Chemical Co., Ltd. | 90 | 80 | 88 | 22.79 | 194.00% | 2.41 | 11.75% | 有望 |
+| JP | [4543.T](reports/2026-12-05/222847/4543_T.md) / [企業研究](research/4543_T.md) | Terumo Corporation | 90 | 75 | 86 | 32.84 | 142.00% | 2.33 | 7.49% | 有望 |
+| US | [SNOW](reports/2026-12-05/222847/SNOW.md) / [企業研究](research/SNOW.md) | Snowflake Inc. | 100 | 50 | 82 | - | 0.00% | 74.57 | -58.23% | 有望 |
+| JP | [9020.T](reports/2026-12-05/222847/9020_T.md) / [企業研究](research/9020_T.md) | East Japan Railway Company | 30 | 90 | 62 | 18.31 | 221.00% | 1.43 | 8.22% | 監視 |
