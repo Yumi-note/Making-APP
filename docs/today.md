@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-05 22:28:47 JST / 実行ID: 2026-12-05-222847</div>
+<div class="meta-line">最終更新: 2026-12-06 22:29:18 JST / 実行ID: 2026-12-06-222918</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [ZM](reports/2026-12-05/222847/ZM.md) / [企業研究](research/ZM.md) | Zoom Communications, Inc. | 100 | 100 | 100 | 8.36 | 111.00% | 2.33 | 28.65% | 有望 |
-| JP | [1605.T](reports/2026-12-05/222847/1605_T.md) / [企業研究](research/1605_T.md) | Inpex Corporation | 100 | 100 | 100 | 7.73 | 324.00% | 0.80 | 11.17% | 有望 |
-| US | [CRM](reports/2026-12-05/222847/CRM.md) / [企業研究](research/CRM.md) | Salesforce, Inc. | 100 | 90 | 96 | 16.49 | 98.00% | 3.86 | 19.03% | 有望 |
-| US | [AMAT](reports/2026-12-05/222847/AMAT.md) / [企業研究](research/AMAT.md) | Applied Materials, Inc. | 100 | 80 | 93 | 25.48 | 66.00% | 9.77 | 43.37% | 有望 |
-| US | [TXN](reports/2026-12-05/222847/TXN.md) / [企業研究](research/TXN.md) | Texas Instruments Incorporated | 100 | 75 | 91 | 36.60 | 215.00% | 13.44 | 39.72% | 有望 |
-| JP | [4307.T](reports/2026-12-05/222847/4307_T.md) / [企業研究](research/4307_T.md) | Nomura Research Institute, Ltd. | 100 | 75 | 91 | 181.94 | 127.00% | 10.45 | 5.12% | 有望 |
-| JP | [4063.T](reports/2026-12-05/222847/4063_T.md) / [企業研究](research/4063_T.md) | Shin-Etsu Chemical Co., Ltd. | 90 | 80 | 88 | 22.79 | 194.00% | 2.41 | 11.75% | 有望 |
-| JP | [4543.T](reports/2026-12-05/222847/4543_T.md) / [企業研究](research/4543_T.md) | Terumo Corporation | 90 | 75 | 86 | 32.84 | 142.00% | 2.33 | 7.49% | 有望 |
-| US | [SNOW](reports/2026-12-05/222847/SNOW.md) / [企業研究](research/SNOW.md) | Snowflake Inc. | 100 | 50 | 82 | - | 0.00% | 74.57 | -58.23% | 有望 |
-| JP | [9020.T](reports/2026-12-05/222847/9020_T.md) / [企業研究](research/9020_T.md) | East Japan Railway Company | 30 | 90 | 62 | 18.31 | 221.00% | 1.43 | 8.22% | 監視 |
+| US | [MU](reports/2026-12-06/222918/MU.md) / [企業研究](research/MU.md) | Micron Technology, Inc. | 100 | 100 | 100 | 9.78 | 8.00% | 5.94 | 88.26% | 有望 |
+| US | [DIS](reports/2026-12-06/222918/DIS.md) / [企業研究](research/DIS.md) | The Walt Disney Company | 100 | 90 | 96 | 23.10 | 154.00% | 2.02 | 9.13% | 有望 |
+| JP | [9432.T](reports/2026-12-06/222918/9432_T.md) / [企業研究](research/9432_T.md) | NTT, Inc. | 100 | 90 | 96 | 15.11 | 311.00% | 1.42 | 9.75% | 有望 |
+| JP | [8306.T](reports/2026-12-06/222918/8306_T.md) / [企業研究](research/8306_T.md) | Mitsubishi UFJ Financial Group, Inc. | 100 | 90 | 96 | 13.41 | 318.00% | 1.62 | 9.55% | 有望 |
+| JP | [9433.T](reports/2026-12-06/222918/9433_T.md) / [企業研究](research/9433_T.md) | KDDI Corporation | 100 | 90 | 96 | 15.10 | 300.00% | 2.07 | 14.51% | 有望 |
+| JP | [4502.T](reports/2026-12-06/222918/4502_T.md) / [企業研究](research/4502_T.md) | Takeda Pharmaceutical Company Limited | 100 | 75 | 91 | 331.27 | 276.00% | 1.59 | 0.56% | 有望 |
+| US | [ABNB](reports/2026-12-06/222918/ABNB.md) / [企業研究](research/ABNB.md) | Airbnb, Inc. | 100 | 55 | 84 | 33.86 | 0.00% | 11.41 | 35.79% | 有望 |
+| US | [INTC](reports/2026-12-06/222918/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.70 | -9.62% | 有望 |
+| US | [UBER](reports/2026-12-06/222918/UBER.md) / [企業研究](research/UBER.md) | Uber Technologies, Inc. | 100 | 50 | 82 | 38.43 | 0.00% | 4.76 | 12.33% | 有望 |
+| JP | [6594.T](reports/2026-12-06/222918/6594_T.md) / [企業研究](research/6594_T.md) | Nidec Corporation | 100 | 50 | 82 | - | 0.00% | 2.29 | -61.33% | 有望 |
