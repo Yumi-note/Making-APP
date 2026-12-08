@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-06 22:29:18 JST / 実行ID: 2026-12-06-222918</div>
+<div class="meta-line">最終更新: 2026-12-08 04:38:39 JST / 実行ID: 2026-12-08-043839</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [MU](reports/2026-12-06/222918/MU.md) / [企業研究](research/MU.md) | Micron Technology, Inc. | 100 | 100 | 100 | 9.78 | 8.00% | 5.94 | 88.26% | 有望 |
-| US | [DIS](reports/2026-12-06/222918/DIS.md) / [企業研究](research/DIS.md) | The Walt Disney Company | 100 | 90 | 96 | 23.10 | 154.00% | 2.02 | 9.13% | 有望 |
-| JP | [9432.T](reports/2026-12-06/222918/9432_T.md) / [企業研究](research/9432_T.md) | NTT, Inc. | 100 | 90 | 96 | 15.11 | 311.00% | 1.42 | 9.75% | 有望 |
-| JP | [8306.T](reports/2026-12-06/222918/8306_T.md) / [企業研究](research/8306_T.md) | Mitsubishi UFJ Financial Group, Inc. | 100 | 90 | 96 | 13.41 | 318.00% | 1.62 | 9.55% | 有望 |
-| JP | [9433.T](reports/2026-12-06/222918/9433_T.md) / [企業研究](research/9433_T.md) | KDDI Corporation | 100 | 90 | 96 | 15.10 | 300.00% | 2.07 | 14.51% | 有望 |
-| JP | [4502.T](reports/2026-12-06/222918/4502_T.md) / [企業研究](research/4502_T.md) | Takeda Pharmaceutical Company Limited | 100 | 75 | 91 | 331.27 | 276.00% | 1.59 | 0.56% | 有望 |
-| US | [ABNB](reports/2026-12-06/222918/ABNB.md) / [企業研究](research/ABNB.md) | Airbnb, Inc. | 100 | 55 | 84 | 33.86 | 0.00% | 11.41 | 35.79% | 有望 |
-| US | [INTC](reports/2026-12-06/222918/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.70 | -9.62% | 有望 |
-| US | [UBER](reports/2026-12-06/222918/UBER.md) / [企業研究](research/UBER.md) | Uber Technologies, Inc. | 100 | 50 | 82 | 38.43 | 0.00% | 4.76 | 12.33% | 有望 |
-| JP | [6594.T](reports/2026-12-06/222918/6594_T.md) / [企業研究](research/6594_T.md) | Nidec Corporation | 100 | 50 | 82 | - | 0.00% | 2.29 | -61.33% | 有望 |
+| US | [MSFT](reports/2026-12-08/043839/MSFT.md) / [企業研究](research/MSFT.md) | Microsoft Corporation | 100 | 90 | 96 | 23.93 | 85.00% | 7.24 | 34.22% | 有望 |
+| US | [ORCL](reports/2026-12-08/043839/ORCL.md) / [企業研究](research/ORCL.md) | Oracle Corporation | 100 | 90 | 96 | 15.29 | 211.00% | 4.64 | 41.19% | 有望 |
+| JP | [6902.T](reports/2026-12-08/043839/6902_T.md) / [企業研究](research/6902_T.md) | DENSO Corporation | 100 | 90 | 96 | 12.37 | 373.00% | 0.95 | 8.93% | 有望 |
+| JP | [6758.T](reports/2026-12-08/043839/6758_T.md) / [企業研究](research/6758_T.md) | Sony Group Corporation | 100 | 90 | 96 | 19.91 | 83.00% | 2.86 | 15.05% | 有望 |
+| JP | [8316.T](reports/2026-12-08/043839/8316_T.md) / [企業研究](research/8316_T.md) | Sumitomo Mitsui Financial Group, Inc. | 100 | 90 | 96 | 14.28 | 325.00% | 1.48 | 8.11% | 有望 |
+| JP | [6367.T](reports/2026-12-08/043839/6367_T.md) / [企業研究](research/6367_T.md) | Daikin Industries,Ltd. | 100 | 80 | 93 | 23.94 | 153.00% | 2.22 | 9.78% | 有望 |
+| US | [AVGO](reports/2026-12-08/043839/AVGO.md) / [企業研究](research/AVGO.md) | Broadcom Inc. | 100 | 75 | 91 | 37.60 | 84.00% | 14.86 | 44.25% | 有望 |
+| US | [ADBE](reports/2026-12-08/043839/ADBE.md) / [企業研究](research/ADBE.md) | Adobe Inc. | 100 | 75 | 91 | 12.20 | 0.00% | 7.14 | 61.90% | 有望 |
+| JP | [6098.T](reports/2026-12-08/043839/6098_T.md) / [企業研究](research/6098_T.md) | Recruit Holdings Co., Ltd. | 100 | 75 | 91 | 36.96 | 16.00% | 13.14 | 39.71% | 有望 |
+| US | [NFLX](reports/2026-12-08/043839/NFLX.md) / [企業研究](research/NFLX.md) | Netflix, Inc. | 100 | 65 | 88 | 16.76 | 0.00% | 8.27 | 53.46% | 有望 |
