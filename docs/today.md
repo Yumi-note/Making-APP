@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-09 01:28:14 JST / 実行ID: 2026-12-09-012814</div>
+<div class="meta-line">最終更新: 2026-12-10 05:57:33 JST / 実行ID: 2026-12-10-055733</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [NVDA](reports/2026-12-09/012814/NVDA.md) / [企業研究](research/NVDA.md) | NVIDIA Corporation | 100 | 100 | 100 | 13.95 | 76.00% | 11.74 | 117.36% | 有望 |
-| US | [PEP](reports/2026-12-09/012814/PEP.md) / [企業研究](research/PEP.md) | PepsiCo, Inc. | 100 | 90 | 96 | 17.25 | 430.00% | 8.39 | 52.19% | 有望 |
-| JP | [7751.T](reports/2026-12-09/012814/7751_T.md) / [企業研究](research/7751_T.md) | Canon Inc. | 100 | 90 | 96 | 12.70 | 314.00% | 1.26 | 11.03% | 有望 |
-| JP | [7974.T](reports/2026-12-09/012814/7974_T.md) / [企業研究](research/7974_T.md) | Nintendo Co., Ltd. | 100 | 80 | 93 | 22.98 | 298.00% | 3.38 | 15.38% | 有望 |
-| US | [TXN](reports/2026-12-09/012814/TXN.md) / [企業研究](research/TXN.md) | Texas Instruments Incorporated | 100 | 75 | 91 | 35.82 | 222.00% | 13.16 | 39.72% | 有望 |
-| JP | [4307.T](reports/2026-12-09/012814/4307_T.md) / [企業研究](research/4307_T.md) | Nomura Research Institute, Ltd. | 100 | 75 | 91 | 195.55 | 124.00% | 11.05 | 5.12% | 有望 |
-| JP | [4543.T](reports/2026-12-09/012814/4543_T.md) / [企業研究](research/4543_T.md) | Terumo Corporation | 100 | 75 | 91 | 32.56 | 141.00% | 2.31 | 7.49% | 有望 |
-| JP | [8766.T](reports/2026-12-09/012814/8766_T.md) / [企業研究](research/8766_T.md) | Tokio Marine Holdings, Inc. | 100 | 75 | 91 | - | 263.00% | 2.11 | 6.32% | 有望 |
-| US | [PLTR](reports/2026-12-09/012814/PLTR.md) / [企業研究](research/PLTR.md) | Palantir Technologies Inc. | 100 | 50 | 82 | 123.77 | 0.00% | 39.57 | 40.91% | 有望 |
-| US | [TSLA](reports/2026-12-09/012814/TSLA.md) / [企業研究](research/TSLA.md) | Tesla, Inc. | 100 | 50 | 82 | 400.77 | 0.00% | 16.15 | 3.84% | 有望 |
+| JP | [7203.T](reports/2026-12-10/055733/7203_T.md) / [企業研究](research/7203_T.md) | Toyota Motor Corporation | 100 | 100 | 100 | 9.93 | 297.00% | 1.06 | 11.58% | 有望 |
+| US | [META](reports/2026-12-10/055733/META.md) / [企業研究](research/META.md) | Meta Platforms, Inc. | 100 | 90 | 96 | 21.88 | 32.00% | 6.11 | 32.26% | 有望 |
+| JP | [8306.T](reports/2026-12-10/055733/8306_T.md) / [企業研究](research/8306_T.md) | Mitsubishi UFJ Financial Group, Inc. | 100 | 90 | 96 | 13.26 | 328.00% | 1.58 | 9.55% | 有望 |
+| JP | [4568.T](reports/2026-12-10/055733/4568_T.md) / [企業研究](research/4568_T.md) | Daiichi Sankyo Company, Limited | 100 | 90 | 96 | 19.65 | 330.00% | 3.12 | 17.59% | 有望 |
+| US | [CSCO](reports/2026-12-10/055733/CSCO.md) / [企業研究](research/CSCO.md) | Cisco Systems, Inc. | 100 | 80 | 93 | 30.29 | 144.00% | 9.19 | 30.38% | 有望 |
+| JP | [8035.T](reports/2026-12-10/055733/8035_T.md) / [企業研究](research/8035_T.md) | Tokyo Electron Limited | 100 | 75 | 91 | 49.21 | 193.00% | 8.32 | 33.80% | 有望 |
+| JP | [4502.T](reports/2026-12-10/055733/4502_T.md) / [企業研究](research/4502_T.md) | Takeda Pharmaceutical Company Limited | 100 | 75 | 91 | 323.33 | 282.00% | 1.55 | 0.56% | 有望 |
+| US | [SPOT](reports/2026-12-10/055733/SPOT.md) / [企業研究](research/SPOT.md) | Spotify Technology S.A. | 100 | 50 | 82 | 38.99 | 0.00% | 13.57 | 35.81% | 有望 |
+| US | [SNOW](reports/2026-12-10/055733/SNOW.md) / [企業研究](research/SNOW.md) | Snowflake Inc. | 100 | 50 | 82 | - | 0.00% | 74.84 | -58.23% | 有望 |
+| US | [INTC](reports/2026-12-10/055733/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.66 | -9.62% | 有望 |
