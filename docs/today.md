@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-10 05:57:33 JST / 実行ID: 2026-12-10-055733</div>
+<div class="meta-line">最終更新: 2026-12-11 07:48:37 JST / 実行ID: 2026-12-11-074837</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| JP | [7203.T](reports/2026-12-10/055733/7203_T.md) / [企業研究](research/7203_T.md) | Toyota Motor Corporation | 100 | 100 | 100 | 9.93 | 297.00% | 1.06 | 11.58% | 有望 |
-| US | [META](reports/2026-12-10/055733/META.md) / [企業研究](research/META.md) | Meta Platforms, Inc. | 100 | 90 | 96 | 21.88 | 32.00% | 6.11 | 32.26% | 有望 |
-| JP | [8306.T](reports/2026-12-10/055733/8306_T.md) / [企業研究](research/8306_T.md) | Mitsubishi UFJ Financial Group, Inc. | 100 | 90 | 96 | 13.26 | 328.00% | 1.58 | 9.55% | 有望 |
-| JP | [4568.T](reports/2026-12-10/055733/4568_T.md) / [企業研究](research/4568_T.md) | Daiichi Sankyo Company, Limited | 100 | 90 | 96 | 19.65 | 330.00% | 3.12 | 17.59% | 有望 |
-| US | [CSCO](reports/2026-12-10/055733/CSCO.md) / [企業研究](research/CSCO.md) | Cisco Systems, Inc. | 100 | 80 | 93 | 30.29 | 144.00% | 9.19 | 30.38% | 有望 |
-| JP | [8035.T](reports/2026-12-10/055733/8035_T.md) / [企業研究](research/8035_T.md) | Tokyo Electron Limited | 100 | 75 | 91 | 49.21 | 193.00% | 8.32 | 33.80% | 有望 |
-| JP | [4502.T](reports/2026-12-10/055733/4502_T.md) / [企業研究](research/4502_T.md) | Takeda Pharmaceutical Company Limited | 100 | 75 | 91 | 323.33 | 282.00% | 1.55 | 0.56% | 有望 |
-| US | [SPOT](reports/2026-12-10/055733/SPOT.md) / [企業研究](research/SPOT.md) | Spotify Technology S.A. | 100 | 50 | 82 | 38.99 | 0.00% | 13.57 | 35.81% | 有望 |
-| US | [SNOW](reports/2026-12-10/055733/SNOW.md) / [企業研究](research/SNOW.md) | Snowflake Inc. | 100 | 50 | 82 | - | 0.00% | 74.84 | -58.23% | 有望 |
-| US | [INTC](reports/2026-12-10/055733/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.66 | -9.62% | 有望 |
+| US | [QCOM](reports/2026-12-11/074837/QCOM.md) / [企業研究](research/QCOM.md) | QUALCOMM Incorporated | 100 | 100 | 100 | 11.64 | 242.00% | 5.36 | 52.81% | 有望 |
+| US | [MU](reports/2026-12-11/074837/MU.md) / [企業研究](research/MU.md) | Micron Technology, Inc. | 100 | 100 | 100 | 9.55 | 8.00% | 5.80 | 88.26% | 有望 |
+| US | [MSFT](reports/2026-12-11/074837/MSFT.md) / [企業研究](research/MSFT.md) | Microsoft Corporation | 100 | 90 | 96 | 23.05 | 89.00% | 6.97 | 34.22% | 有望 |
+| JP | [2914.T](reports/2026-12-11/074837/2914_T.md) / [企業研究](research/2914_T.md) | Japan Tobacco Inc. | 100 | 90 | 96 | 17.81 | 223.00% | 2.62 | 14.66% | 有望 |
+| JP | [8411.T](reports/2026-12-11/074837/8411_T.md) / [企業研究](research/8411_T.md) | Mizuho Financial Group, Inc. | 100 | 90 | 96 | 12.34 | 259.00% | 1.58 | 13.08% | 有望 |
+| JP | [6758.T](reports/2026-12-11/074837/6758_T.md) / [企業研究](research/6758_T.md) | Sony Group Corporation | 100 | 90 | 96 | 19.38 | 85.00% | 2.79 | 15.05% | 有望 |
+| JP | [8316.T](reports/2026-12-11/074837/8316_T.md) / [企業研究](research/8316_T.md) | Sumitomo Mitsui Financial Group, Inc. | 100 | 90 | 96 | 13.27 | 327.00% | 1.40 | 8.11% | 有望 |
+| US | [NFLX](reports/2026-12-11/074837/NFLX.md) / [企業研究](research/NFLX.md) | Netflix, Inc. | 100 | 65 | 88 | 17.34 | 0.00% | 8.41 | 53.46% | 有望 |
+| US | [ABNB](reports/2026-12-11/074837/ABNB.md) / [企業研究](research/ABNB.md) | Airbnb, Inc. | 100 | 55 | 84 | 34.86 | 0.00% | 11.64 | 35.79% | 有望 |
+| JP | [9020.T](reports/2026-12-11/074837/9020_T.md) / [企業研究](research/9020_T.md) | East Japan Railway Company | 40 | 90 | 66 | 18.51 | 220.00% | 1.44 | 8.22% | 監視 |
