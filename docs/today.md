@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-12 07:55:00 JST / 実行ID: 2026-12-12-075500</div>
+<div class="meta-line">最終更新: 2026-12-13 06:04:57 JST / 実行ID: 2026-12-13-060457</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| JP | [1605.T](reports/2026-12-12/075500/1605_T.md) / [企業研究](research/1605_T.md) | Inpex Corporation | 100 | 100 | 100 | 7.71 | 333.00% | 0.78 | 11.17% | 有望 |
-| US | [PEP](reports/2026-12-12/075500/PEP.md) / [企業研究](research/PEP.md) | PepsiCo, Inc. | 100 | 90 | 96 | 16.85 | 442.00% | 8.20 | 52.19% | 有望 |
-| JP | [6902.T](reports/2026-12-12/075500/6902_T.md) / [企業研究](research/6902_T.md) | DENSO Corporation | 100 | 90 | 96 | 12.53 | 375.00% | 0.96 | 8.93% | 有望 |
-| JP | [7974.T](reports/2026-12-12/075500/7974_T.md) / [企業研究](research/7974_T.md) | Nintendo Co., Ltd. | 100 | 80 | 93 | 22.76 | 289.00% | 3.39 | 15.38% | 有望 |
-| US | [ADBE](reports/2026-12-12/075500/ADBE.md) / [企業研究](research/ADBE.md) | Adobe Inc. | 100 | 75 | 91 | 11.38 | 0.00% | 6.62 | 61.33% | 有望 |
-| JP | [4543.T](reports/2026-12-12/075500/4543_T.md) / [企業研究](research/4543_T.md) | Terumo Corporation | 100 | 75 | 91 | 32.00 | 146.00% | 2.28 | 7.49% | 有望 |
-| US | [PANW](reports/2026-12-12/075500/PANW.md) / [企業研究](research/PANW.md) | Palo Alto Networks, Inc. | 100 | 50 | 82 | 771.61 | 0.00% | 12.57 | 2.44% | 有望 |
-| US | [PLTR](reports/2026-12-12/075500/PLTR.md) / [企業研究](research/PLTR.md) | Palantir Technologies Inc. | 100 | 50 | 82 | 120.69 | 0.00% | 38.58 | 40.91% | 有望 |
-| US | [TSLA](reports/2026-12-12/075500/TSLA.md) / [企業研究](research/TSLA.md) | Tesla, Inc. | 100 | 50 | 82 | 387.97 | 0.00% | 15.46 | 3.84% | 有望 |
-| JP | [6594.T](reports/2026-12-12/075500/6594_T.md) / [企業研究](research/6594_T.md) | Nidec Corporation | 100 | 50 | 82 | - | 0.00% | 2.49 | -61.33% | 有望 |
+| US | [CSCO](reports/2026-12-13/060457/CSCO.md) / [企業研究](research/CSCO.md) | Cisco Systems, Inc. | 100 | 80 | 93 | 31.27 | 143.00% | 8.97 | 30.38% | 有望 |
+| JP | [6367.T](reports/2026-12-13/060457/6367_T.md) / [企業研究](research/6367_T.md) | Daikin Industries,Ltd. | 100 | 80 | 93 | 23.25 | 159.00% | 2.17 | 9.78% | 有望 |
+| US | [TXN](reports/2026-12-13/060457/TXN.md) / [企業研究](research/TXN.md) | Texas Instruments Incorporated | 100 | 75 | 91 | 35.78 | 220.00% | 13.14 | 39.72% | 有望 |
+| JP | [7267.T](reports/2026-12-13/060457/7267_T.md) / [企業研究](research/7267_T.md) | Honda Motor Co., Ltd. | 100 | 75 | 91 | - | 389.00% | 0.58 | -1.15% | 有望 |
+| JP | [8035.T](reports/2026-12-13/060457/8035_T.md) / [企業研究](research/8035_T.md) | Tokyo Electron Limited | 100 | 75 | 91 | 43.17 | 203.00% | 7.93 | 33.80% | 有望 |
+| US | [TWLO](reports/2026-12-13/060457/TWLO.md) / [企業研究](research/TWLO.md) | Twilio Inc. | 100 | 65 | 88 | 20.08 | 0.00% | 2.79 | 14.92% | 有望 |
+| JP | [4063.T](reports/2026-12-13/060457/4063_T.md) / [企業研究](research/4063_T.md) | Shin-Etsu Chemical Co., Ltd. | 90 | 80 | 88 | 20.14 | 212.00% | 2.20 | 11.75% | 有望 |
+| JP | [6273.T](reports/2026-12-13/060457/6273_T.md) / [企業研究](research/6273_T.md) | SMC Corporation | 80 | 90 | 86 | 17.63 | 165.00% | 1.75 | 10.53% | 有望 |
+| US | [SNOW](reports/2026-12-13/060457/SNOW.md) / [企業研究](research/SNOW.md) | Snowflake Inc. | 100 | 50 | 82 | - | 0.00% | 67.86 | -58.23% | 有望 |
+| US | [INTC](reports/2026-12-13/060457/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.53 | -9.62% | 有望 |
