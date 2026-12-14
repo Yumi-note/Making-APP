@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-13 06:04:57 JST / 実行ID: 2026-12-13-060457</div>
+<div class="meta-line">最終更新: 2026-12-14 05:54:35 JST / 実行ID: 2026-12-14-055435</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [CSCO](reports/2026-12-13/060457/CSCO.md) / [企業研究](research/CSCO.md) | Cisco Systems, Inc. | 100 | 80 | 93 | 31.27 | 143.00% | 8.97 | 30.38% | 有望 |
-| JP | [6367.T](reports/2026-12-13/060457/6367_T.md) / [企業研究](research/6367_T.md) | Daikin Industries,Ltd. | 100 | 80 | 93 | 23.25 | 159.00% | 2.17 | 9.78% | 有望 |
-| US | [TXN](reports/2026-12-13/060457/TXN.md) / [企業研究](research/TXN.md) | Texas Instruments Incorporated | 100 | 75 | 91 | 35.78 | 220.00% | 13.14 | 39.72% | 有望 |
-| JP | [7267.T](reports/2026-12-13/060457/7267_T.md) / [企業研究](research/7267_T.md) | Honda Motor Co., Ltd. | 100 | 75 | 91 | - | 389.00% | 0.58 | -1.15% | 有望 |
-| JP | [8035.T](reports/2026-12-13/060457/8035_T.md) / [企業研究](research/8035_T.md) | Tokyo Electron Limited | 100 | 75 | 91 | 43.17 | 203.00% | 7.93 | 33.80% | 有望 |
-| US | [TWLO](reports/2026-12-13/060457/TWLO.md) / [企業研究](research/TWLO.md) | Twilio Inc. | 100 | 65 | 88 | 20.08 | 0.00% | 2.79 | 14.92% | 有望 |
-| JP | [4063.T](reports/2026-12-13/060457/4063_T.md) / [企業研究](research/4063_T.md) | Shin-Etsu Chemical Co., Ltd. | 90 | 80 | 88 | 20.14 | 212.00% | 2.20 | 11.75% | 有望 |
-| JP | [6273.T](reports/2026-12-13/060457/6273_T.md) / [企業研究](research/6273_T.md) | SMC Corporation | 80 | 90 | 86 | 17.63 | 165.00% | 1.75 | 10.53% | 有望 |
-| US | [SNOW](reports/2026-12-13/060457/SNOW.md) / [企業研究](research/SNOW.md) | Snowflake Inc. | 100 | 50 | 82 | - | 0.00% | 67.86 | -58.23% | 有望 |
-| US | [INTC](reports/2026-12-13/060457/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.53 | -9.62% | 有望 |
+| US | [MU](reports/2026-12-14/055435/MU.md) / [企業研究](research/MU.md) | Micron Technology, Inc. | 100 | 100 | 100 | 10.18 | 8.00% | 6.19 | 88.26% | 有望 |
+| US | [ZM](reports/2026-12-14/055435/ZM.md) / [企業研究](research/ZM.md) | Zoom Communications, Inc. | 100 | 100 | 100 | 8.25 | 115.00% | 2.23 | 28.65% | 有望 |
+| US | [MSFT](reports/2026-12-14/055435/MSFT.md) / [企業研究](research/MSFT.md) | Microsoft Corporation | 100 | 90 | 96 | 22.96 | 89.00% | 6.94 | 34.22% | 有望 |
+| JP | [8411.T](reports/2026-12-14/055435/8411_T.md) / [企業研究](research/8411_T.md) | Mizuho Financial Group, Inc. | 100 | 90 | 96 | 12.23 | 272.00% | 1.57 | 13.08% | 有望 |
+| JP | [2914.T](reports/2026-12-14/055435/2914_T.md) / [企業研究](research/2914_T.md) | Japan Tobacco Inc. | 100 | 90 | 96 | 17.98 | 224.00% | 2.65 | 14.66% | 有望 |
+| JP | [4568.T](reports/2026-12-14/055435/4568_T.md) / [企業研究](research/4568_T.md) | Daiichi Sankyo Company, Limited | 100 | 90 | 96 | 19.52 | 342.00% | 3.10 | 17.59% | 有望 |
+| JP | [8306.T](reports/2026-12-14/055435/8306_T.md) / [企業研究](research/8306_T.md) | Mitsubishi UFJ Financial Group, Inc. | 100 | 90 | 96 | 12.49 | 340.00% | 1.50 | 9.55% | 有望 |
+| JP | [6758.T](reports/2026-12-14/055435/6758_T.md) / [企業研究](research/6758_T.md) | Sony Group Corporation | 100 | 90 | 96 | 19.69 | 86.00% | 2.84 | 15.05% | 有望 |
+| US | [NFLX](reports/2026-12-14/055435/NFLX.md) / [企業研究](research/NFLX.md) | Netflix, Inc. | 100 | 65 | 88 | 17.89 | 0.00% | 8.68 | 53.46% | 有望 |
+| US | [SNAP](reports/2026-12-14/055435/SNAP.md) / [企業研究](research/SNAP.md) | Snap Inc. | 100 | 50 | 82 | - | 0.00% | 4.16 | -6.78% | 有望 |
