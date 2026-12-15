@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-15 12:12:52 JST / 実行ID: 2026-12-15-121252</div>
+<div class="meta-line">最終更新: 2026-12-15 12:17:38 JST / 実行ID: 2026-12-15-121738</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [GOOGL](reports/2026-12-15/121252/GOOGL.md) / [企業研究](research/GOOGL.md) | Alphabet Inc. | 100 | 100 | 100 | 13.92 | 33.00% | 4.97 | 44.29% | 有望 |
-| US | [NVDA](reports/2026-12-15/121252/NVDA.md) / [企業研究](research/NVDA.md) | NVIDIA Corporation | 100 | 100 | 100 | 13.28 | 81.00% | 11.16 | 117.36% | 有望 |
-| JP | [1605.T](reports/2026-12-15/121252/1605_T.md) / [企業研究](research/1605_T.md) | Inpex Corporation | 100 | 100 | 100 | 7.40 | 343.00% | 0.75 | 11.17% | 有望 |
-| JP | [7203.T](reports/2026-12-15/121252/7203_T.md) / [企業研究](research/7203_T.md) | Toyota Motor Corporation | 100 | 100 | 100 | 9.93 | 290.00% | 1.08 | 11.58% | 有望 |
-| JP | [7751.T](reports/2026-12-15/121252/7751_T.md) / [企業研究](research/7751_T.md) | Canon Inc. | 100 | 90 | 96 | 12.37 | 323.00% | 1.23 | 11.03% | 有望 |
-| US | [AAPL](reports/2026-12-15/121252/AAPL.md) / [企業研究](research/AAPL.md) | Apple Inc. | 100 | 75 | 91 | 37.05 | 32.00% | 43.13 | 142.26% | 有望 |
-| JP | [4543.T](reports/2026-12-15/121252/4543_T.md) / [企業研究](research/4543_T.md) | Terumo Corporation | 100 | 75 | 91 | 33.42 | 142.00% | 2.38 | 7.49% | 有望 |
-| JP | [8766.T](reports/2026-12-15/121252/8766_T.md) / [企業研究](research/8766_T.md) | Tokio Marine Holdings, Inc. | 100 | 75 | 91 | - | 282.00% | 1.94 | 6.32% | 有望 |
-| US | [AMZN](reports/2026-12-15/121252/AMZN.md) / [企業研究](research/AMZN.md) | Amazon.com, Inc. | 100 | 65 | 88 | 20.15 | 0.00% | 4.46 | 27.42% | 有望 |
-| US | [PANW](reports/2026-12-15/121252/PANW.md) / [企業研究](research/PANW.md) | Palo Alto Networks, Inc. | 100 | 50 | 82 | 754.61 | 0.00% | 12.29 | 2.44% | 有望 |
+| JP | [9101.T](reports/2026-12-15/121738/9101_T.md) / [企業研究](research/9101_T.md) | Nippon Yusen Kabushiki Kaisha | 100 | 100 | 100 | 8.71 | 490.00% | 0.83 | 10.24% | 有望 |
+| US | [TXN](reports/2026-12-15/121738/TXN.md) / [企業研究](research/TXN.md) | Texas Instruments Incorporated | 100 | 80 | 93 | 33.96 | 232.00% | 12.47 | 39.72% | 有望 |
+| JP | [7974.T](reports/2026-12-15/121738/7974_T.md) / [企業研究](research/7974_T.md) | Nintendo Co., Ltd. | 100 | 80 | 93 | 21.74 | 296.00% | 3.24 | 15.38% | 有望 |
+| JP | [4063.T](reports/2026-12-15/121738/4063_T.md) / [企業研究](research/4063_T.md) | Shin-Etsu Chemical Co., Ltd. | 90 | 90 | 92 | 19.84 | 213.00% | 2.17 | 11.75% | 有望 |
+| US | [ADBE](reports/2026-12-15/121738/ADBE.md) / [企業研究](research/ADBE.md) | Adobe Inc. | 100 | 75 | 91 | 11.22 | 0.00% | 6.52 | 61.33% | 有望 |
+| JP | [6501.T](reports/2026-12-15/121738/6501_T.md) / [企業研究](research/6501_T.md) | Hitachi, Ltd. | 100 | 75 | 91 | 32.62 | 109.00% | 3.69 | 12.34% | 有望 |
+| US | [TWLO](reports/2026-12-15/121738/TWLO.md) / [企業研究](research/TWLO.md) | Twilio Inc. | 100 | 65 | 88 | 20.55 | 0.00% | 2.86 | 14.92% | 有望 |
+| US | [ABNB](reports/2026-12-15/121738/ABNB.md) / [企業研究](research/ABNB.md) | Airbnb, Inc. | 100 | 55 | 84 | 34.86 | 0.00% | 11.75 | 35.79% | 有望 |
+| US | [AMD](reports/2026-12-15/121738/AMD.md) / [企業研究](research/AMD.md) | Advanced Micro Devices, Inc. | 100 | 50 | 82 | 87.29 | 0.00% | 9.80 | 11.96% | 有望 |
+| JP | [6594.T](reports/2026-12-15/121738/6594_T.md) / [企業研究](research/6594_T.md) | Nidec Corporation | 100 | 50 | 82 | - | 0.00% | 2.63 | -61.33% | 有望 |
