@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-16 07:32:01 JST / 実行ID: 2026-12-16-073201</div>
+<div class="meta-line">最終更新: 2026-12-16 22:47:28 JST / 実行ID: 2026-12-16-224728</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [QCOM](reports/2026-12-16/073201/QCOM.md) / [企業研究](research/QCOM.md) | QUALCOMM Incorporated | 100 | 100 | 100 | 11.49 | 248.00% | 5.15 | 52.81% | 有望 |
-| US | [CRM](reports/2026-12-16/073201/CRM.md) / [企業研究](research/CRM.md) | Salesforce, Inc. | 100 | 100 | 100 | 14.36 | 107.00% | 3.13 | 19.03% | 有望 |
-| JP | [8306.T](reports/2026-12-16/073201/8306_T.md) / [企業研究](research/8306_T.md) | Mitsubishi UFJ Financial Group, Inc. | 100 | 100 | 100 | 11.97 | 351.00% | 1.44 | 9.55% | 有望 |
-| US | [MSFT](reports/2026-12-16/073201/MSFT.md) / [企業研究](research/MSFT.md) | Microsoft Corporation | 100 | 90 | 96 | 22.04 | 92.00% | 6.67 | 34.22% | 有望 |
-| JP | [8316.T](reports/2026-12-16/073201/8316_T.md) / [企業研究](research/8316_T.md) | Sumitomo Mitsui Financial Group, Inc. | 100 | 90 | 96 | 13.03 | 351.00% | 1.35 | 8.11% | 有望 |
-| JP | [9433.T](reports/2026-12-16/073201/9433_T.md) / [企業研究](research/9433_T.md) | KDDI Corporation | 100 | 90 | 96 | 15.02 | 294.00% | 2.08 | 14.51% | 有望 |
-| JP | [7267.T](reports/2026-12-16/073201/7267_T.md) / [企業研究](research/7267_T.md) | Honda Motor Co., Ltd. | 100 | 75 | 91 | - | 376.00% | 0.58 | -1.15% | 有望 |
-| US | [NFLX](reports/2026-12-16/073201/NFLX.md) / [企業研究](research/NFLX.md) | Netflix, Inc. | 100 | 65 | 88 | 16.93 | 0.00% | 8.21 | 53.46% | 有望 |
-| US | [UBER](reports/2026-12-16/073201/UBER.md) / [企業研究](research/UBER.md) | Uber Technologies, Inc. | 100 | 55 | 84 | 33.89 | 0.00% | 4.25 | 12.33% | 有望 |
-| JP | [9020.T](reports/2026-12-16/073201/9020_T.md) / [企業研究](research/9020_T.md) | East Japan Railway Company | 40 | 90 | 66 | 18.26 | 215.00% | 1.42 | 8.22% | 監視 |
+| US | [ZM](reports/2026-12-16/224728/ZM.md) / [企業研究](research/ZM.md) | Zoom Communications, Inc. | 100 | 100 | 100 | 8.46 | 115.00% | 2.29 | 28.65% | 有望 |
+| JP | [7203.T](reports/2026-12-16/224728/7203_T.md) / [企業研究](research/7203_T.md) | Toyota Motor Corporation | 100 | 100 | 100 | 9.62 | 292.00% | 1.04 | 11.58% | 有望 |
+| US | [ORCL](reports/2026-12-16/224728/ORCL.md) / [企業研究](research/ORCL.md) | Oracle Corporation | 100 | 90 | 96 | 17.46 | 203.00% | 4.23 | 31.64% | 有望 |
+| JP | [9984.T](reports/2026-12-16/224728/9984_T.md) / [企業研究](research/9984_T.md) | SoftBank Group Corp. | 100 | 90 | 96 | 15.58 | 31.00% | 1.31 | 9.76% | 有望 |
+| US | [AVGO](reports/2026-12-16/224728/AVGO.md) / [企業研究](research/AVGO.md) | Broadcom Inc. | 100 | 75 | 91 | 38.74 | 83.00% | 15.32 | 46.92% | 有望 |
+| JP | [6098.T](reports/2026-12-16/224728/6098_T.md) / [企業研究](research/6098_T.md) | Recruit Holdings Co., Ltd. | 100 | 75 | 91 | 35.83 | 16.00% | 12.73 | 39.71% | 有望 |
+| JP | [8766.T](reports/2026-12-16/224728/8766_T.md) / [企業研究](research/8766_T.md) | Tokio Marine Holdings, Inc. | 100 | 75 | 91 | - | 288.00% | 1.93 | 6.32% | 有望 |
+| JP | [4502.T](reports/2026-12-16/224728/4502_T.md) / [企業研究](research/4502_T.md) | Takeda Pharmaceutical Company Limited | 100 | 75 | 91 | 319.13 | 286.00% | 1.48 | 0.56% | 有望 |
+| US | [SNAP](reports/2026-12-16/224728/SNAP.md) / [企業研究](research/SNAP.md) | Snap Inc. | 100 | 50 | 82 | - | 0.00% | 4.09 | -6.78% | 有望 |
+| US | [PANW](reports/2026-12-16/224728/PANW.md) / [企業研究](research/PANW.md) | Palo Alto Networks, Inc. | 100 | 50 | 82 | 784.95 | 0.00% | 13.01 | 2.44% | 有望 |
