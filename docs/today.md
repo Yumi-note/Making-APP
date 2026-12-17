@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-16 22:47:28 JST / 実行ID: 2026-12-16-224728</div>
+<div class="meta-line">最終更新: 2026-12-17 19:59:13 JST / 実行ID: 2026-12-17-195913</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [ZM](reports/2026-12-16/224728/ZM.md) / [企業研究](research/ZM.md) | Zoom Communications, Inc. | 100 | 100 | 100 | 8.46 | 115.00% | 2.29 | 28.65% | 有望 |
-| JP | [7203.T](reports/2026-12-16/224728/7203_T.md) / [企業研究](research/7203_T.md) | Toyota Motor Corporation | 100 | 100 | 100 | 9.62 | 292.00% | 1.04 | 11.58% | 有望 |
-| US | [ORCL](reports/2026-12-16/224728/ORCL.md) / [企業研究](research/ORCL.md) | Oracle Corporation | 100 | 90 | 96 | 17.46 | 203.00% | 4.23 | 31.64% | 有望 |
-| JP | [9984.T](reports/2026-12-16/224728/9984_T.md) / [企業研究](research/9984_T.md) | SoftBank Group Corp. | 100 | 90 | 96 | 15.58 | 31.00% | 1.31 | 9.76% | 有望 |
-| US | [AVGO](reports/2026-12-16/224728/AVGO.md) / [企業研究](research/AVGO.md) | Broadcom Inc. | 100 | 75 | 91 | 38.74 | 83.00% | 15.32 | 46.92% | 有望 |
-| JP | [6098.T](reports/2026-12-16/224728/6098_T.md) / [企業研究](research/6098_T.md) | Recruit Holdings Co., Ltd. | 100 | 75 | 91 | 35.83 | 16.00% | 12.73 | 39.71% | 有望 |
-| JP | [8766.T](reports/2026-12-16/224728/8766_T.md) / [企業研究](research/8766_T.md) | Tokio Marine Holdings, Inc. | 100 | 75 | 91 | - | 288.00% | 1.93 | 6.32% | 有望 |
-| JP | [4502.T](reports/2026-12-16/224728/4502_T.md) / [企業研究](research/4502_T.md) | Takeda Pharmaceutical Company Limited | 100 | 75 | 91 | 319.13 | 286.00% | 1.48 | 0.56% | 有望 |
-| US | [SNAP](reports/2026-12-16/224728/SNAP.md) / [企業研究](research/SNAP.md) | Snap Inc. | 100 | 50 | 82 | - | 0.00% | 4.09 | -6.78% | 有望 |
-| US | [PANW](reports/2026-12-16/224728/PANW.md) / [企業研究](research/PANW.md) | Palo Alto Networks, Inc. | 100 | 50 | 82 | 784.95 | 0.00% | 13.01 | 2.44% | 有望 |
+| US | [GOOGL](reports/2026-12-17/195913/GOOGL.md) / [企業研究](research/GOOGL.md) | Alphabet Inc. | 100 | 100 | 100 | 14.64 | 33.00% | 5.23 | 44.29% | 有望 |
+| JP | [1605.T](reports/2026-12-17/195913/1605_T.md) / [企業研究](research/1605_T.md) | Inpex Corporation | 100 | 100 | 100 | 7.38 | 356.00% | 0.75 | 11.17% | 有望 |
+| US | [DIS](reports/2026-12-17/195913/DIS.md) / [企業研究](research/DIS.md) | The Walt Disney Company | 100 | 90 | 96 | 22.44 | 158.00% | 1.96 | 9.13% | 有望 |
+| JP | [3382.T](reports/2026-12-17/195913/3382_T.md) / [企業研究](research/3382_T.md) | Seven & i Holdings Co., Ltd. | 100 | 90 | 96 | 17.33 | 277.00% | 1.33 | 8.08% | 有望 |
+| JP | [2914.T](reports/2026-12-17/195913/2914_T.md) / [企業研究](research/2914_T.md) | Japan Tobacco Inc. | 100 | 90 | 96 | 17.45 | 230.00% | 2.57 | 14.66% | 有望 |
+| JP | [9432.T](reports/2026-12-17/195913/9432_T.md) / [企業研究](research/9432_T.md) | NTT, Inc. | 100 | 90 | 96 | 15.08 | 312.00% | 1.41 | 9.75% | 有望 |
+| US | [ADBE](reports/2026-12-17/195913/ADBE.md) / [企業研究](research/ADBE.md) | Adobe Inc. | 100 | 75 | 91 | 11.07 | 0.00% | 6.43 | 61.33% | 有望 |
+| US | [TXN](reports/2026-12-17/195913/TXN.md) / [企業研究](research/TXN.md) | Texas Instruments Incorporated | 100 | 75 | 91 | 37.19 | 223.00% | 13.66 | 39.72% | 有望 |
+| JP | [4543.T](reports/2026-12-17/195913/4543_T.md) / [企業研究](research/4543_T.md) | Terumo Corporation | 100 | 75 | 91 | 33.04 | 141.00% | 2.35 | 7.49% | 有望 |
+| US | [TSLA](reports/2026-12-17/195913/TSLA.md) / [企業研究](research/TSLA.md) | Tesla, Inc. | 100 | 50 | 82 | 416.28 | 0.00% | 16.59 | 3.84% | 有望 |
