@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-18 20:24:24 JST / 実行ID: 2026-12-18-202424</div>
+<div class="meta-line">最終更新: 2026-12-19 19:19:01 JST / 実行ID: 2026-12-19-191901</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [CRM](reports/2026-12-18/202424/CRM.md) / [企業研究](research/CRM.md) | Salesforce, Inc. | 100 | 100 | 100 | 14.11 | 111.00% | 3.08 | 19.03% | 有望 |
-| US | [ZM](reports/2026-12-18/202424/ZM.md) / [企業研究](research/ZM.md) | Zoom Communications, Inc. | 100 | 100 | 100 | 8.35 | 113.00% | 2.26 | 28.65% | 有望 |
-| US | [QCOM](reports/2026-12-18/202424/QCOM.md) / [企業研究](research/QCOM.md) | QUALCOMM Incorporated | 100 | 100 | 100 | 13.34 | 219.00% | 5.97 | 52.81% | 有望 |
-| US | [NVDA](reports/2026-12-18/202424/NVDA.md) / [企業研究](research/NVDA.md) | NVIDIA Corporation | 100 | 90 | 96 | 15.03 | 73.00% | 12.62 | 117.36% | 有望 |
-| JP | [9984.T](reports/2026-12-18/202424/9984_T.md) / [企業研究](research/9984_T.md) | SoftBank Group Corp. | 100 | 90 | 96 | 18.76 | 26.00% | 1.47 | 9.76% | 有望 |
-| JP | [7751.T](reports/2026-12-18/202424/7751_T.md) / [企業研究](research/7751_T.md) | Canon Inc. | 100 | 90 | 96 | 12.41 | 330.00% | 1.23 | 11.03% | 有望 |
-| JP | [9433.T](reports/2026-12-18/202424/9433_T.md) / [企業研究](research/9433_T.md) | KDDI Corporation | 100 | 90 | 96 | 15.37 | 297.00% | 2.13 | 14.51% | 有望 |
-| JP | [4307.T](reports/2026-12-18/202424/4307_T.md) / [企業研究](research/4307_T.md) | Nomura Research Institute, Ltd. | 100 | 75 | 91 | 179.90 | 128.00% | 10.34 | 5.12% | 有望 |
-| JP | [6098.T](reports/2026-12-18/202424/6098_T.md) / [企業研究](research/6098_T.md) | Recruit Holdings Co., Ltd. | 100 | 75 | 91 | 35.40 | 15.00% | 12.58 | 39.71% | 有望 |
-| US | [NFLX](reports/2026-12-18/202424/NFLX.md) / [企業研究](research/NFLX.md) | Netflix, Inc. | 100 | 65 | 88 | 17.83 | 0.00% | 8.65 | 53.46% | 有望 |
+| US | [ORCL](reports/2026-12-19/191901/ORCL.md) / [企業研究](research/ORCL.md) | Oracle Corporation | 100 | 90 | 96 | 20.49 | 167.00% | 4.96 | 31.64% | 有望 |
+| US | [PEP](reports/2026-12-19/191901/PEP.md) / [企業研究](research/PEP.md) | PepsiCo, Inc. | 100 | 90 | 96 | 17.16 | 434.00% | 8.53 | 52.19% | 有望 |
+| JP | [3382.T](reports/2026-12-19/191901/3382_T.md) / [企業研究](research/3382_T.md) | Seven & i Holdings Co., Ltd. | 100 | 90 | 96 | 17.48 | 274.00% | 1.34 | 8.08% | 有望 |
+| JP | [2914.T](reports/2026-12-19/191901/2914_T.md) / [企業研究](research/2914_T.md) | Japan Tobacco Inc. | 100 | 90 | 96 | 17.42 | 229.00% | 2.56 | 14.66% | 有望 |
+| US | [ADBE](reports/2026-12-19/191901/ADBE.md) / [企業研究](research/ADBE.md) | Adobe Inc. | 100 | 75 | 91 | 11.08 | 0.00% | 6.53 | 61.33% | 有望 |
+| JP | [8766.T](reports/2026-12-19/191901/8766_T.md) / [企業研究](research/8766_T.md) | Tokio Marine Holdings, Inc. | 100 | 75 | 91 | - | 279.00% | 2.00 | 6.32% | 有望 |
+| JP | [8035.T](reports/2026-12-19/191901/8035_T.md) / [企業研究](research/8035_T.md) | Tokyo Electron Limited | 100 | 75 | 91 | 48.30 | 181.00% | 8.88 | 33.80% | 有望 |
+| US | [AMD](reports/2026-12-19/191901/AMD.md) / [企業研究](research/AMD.md) | Advanced Micro Devices, Inc. | 100 | 50 | 82 | 109.58 | 0.00% | 12.30 | 11.96% | 有望 |
+| US | [PLTR](reports/2026-12-19/191901/PLTR.md) / [企業研究](research/PLTR.md) | Palantir Technologies Inc. | 100 | 50 | 82 | 134.38 | 0.00% | 43.82 | 40.91% | 有望 |
+| JP | [6594.T](reports/2026-12-19/191901/6594_T.md) / [企業研究](research/6594_T.md) | Nidec Corporation | 100 | 50 | 82 | 36.80 | 0.00% | 2.74 | -41.68% | 有望 |
