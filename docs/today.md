@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-20 19:38:24 JST / 実行ID: 2026-12-20-193824</div>
+<div class="meta-line">最終更新: 2026-12-21 22:45:04 JST / 実行ID: 2026-12-21-224504</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [PYPL](reports/2026-12-20/193824/PYPL.md) / [企業研究](research/PYPL.md) | PayPal Holdings, Inc. | 100 | 100 | 100 | 10.57 | 103.00% | 2.38 | 23.82% | 有望 |
-| US | [QCOM](reports/2026-12-20/193824/QCOM.md) / [企業研究](research/QCOM.md) | QUALCOMM Incorporated | 100 | 100 | 100 | 13.30 | 219.00% | 5.95 | 52.81% | 有望 |
-| US | [DIS](reports/2026-12-20/193824/DIS.md) / [企業研究](research/DIS.md) | The Walt Disney Company | 100 | 90 | 96 | 22.46 | 158.00% | 2.01 | 9.13% | 有望 |
-| JP | [8306.T](reports/2026-12-20/193824/8306_T.md) / [企業研究](research/8306_T.md) | Mitsubishi UFJ Financial Group, Inc. | 100 | 90 | 96 | 12.29 | 347.00% | 1.48 | 9.55% | 有望 |
-| JP | [4568.T](reports/2026-12-20/193824/4568_T.md) / [企業研究](research/4568_T.md) | Daiichi Sankyo Company, Limited | 100 | 90 | 96 | 19.44 | 336.00% | 3.08 | 17.59% | 有望 |
-| JP | [8316.T](reports/2026-12-20/193824/8316_T.md) / [企業研究](research/8316_T.md) | Sumitomo Mitsui Financial Group, Inc. | 100 | 90 | 96 | 13.36 | 345.00% | 1.39 | 8.11% | 有望 |
-| JP | [7751.T](reports/2026-12-20/193824/7751_T.md) / [企業研究](research/7751_T.md) | Canon Inc. | 100 | 90 | 96 | 12.41 | 326.00% | 1.23 | 11.03% | 有望 |
-| JP | [6098.T](reports/2026-12-20/193824/6098_T.md) / [企業研究](research/6098_T.md) | Recruit Holdings Co., Ltd. | 100 | 75 | 91 | 35.40 | 16.00% | 12.58 | 39.71% | 有望 |
-| US | [NFLX](reports/2026-12-20/193824/NFLX.md) / [企業研究](research/NFLX.md) | Netflix, Inc. | 100 | 65 | 88 | 17.48 | 0.00% | 8.63 | 53.46% | 有望 |
-| US | [INTC](reports/2026-12-20/193824/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.72 | -9.62% | 有望 |
+| US | [MU](reports/2026-12-21/224504/MU.md) / [企業研究](research/MU.md) | Micron Technology, Inc. | 100 | 100 | 100 | 7.69 | 7.00% | 4.93 | 104.48% | 有望 |
+| US | [ORCL](reports/2026-12-21/224504/ORCL.md) / [企業研究](research/ORCL.md) | Oracle Corporation | 100 | 90 | 96 | 20.57 | 167.00% | 4.98 | 31.64% | 有望 |
+| JP | [9433.T](reports/2026-12-21/224504/9433_T.md) / [企業研究](research/9433_T.md) | KDDI Corporation | 100 | 90 | 96 | 15.41 | 292.00% | 2.14 | 14.51% | 有望 |
+| JP | [3382.T](reports/2026-12-21/224504/3382_T.md) / [企業研究](research/3382_T.md) | Seven & i Holdings Co., Ltd. | 100 | 90 | 96 | 17.51 | 274.00% | 1.34 | 8.08% | 有望 |
+| US | [AVGO](reports/2026-12-21/224504/AVGO.md) / [企業研究](research/AVGO.md) | Broadcom Inc. | 100 | 75 | 91 | 42.71 | 74.00% | 16.98 | 46.92% | 有望 |
+| JP | [8035.T](reports/2026-12-21/224504/8035_T.md) / [企業研究](research/8035_T.md) | Tokyo Electron Limited | 100 | 75 | 91 | 48.30 | 181.00% | 8.81 | 33.80% | 有望 |
+| JP | [4063.T](reports/2026-12-21/224504/4063_T.md) / [企業研究](research/4063_T.md) | Shin-Etsu Chemical Co., Ltd. | 90 | 80 | 88 | 20.79 | 206.00% | 2.27 | 11.75% | 有望 |
+| JP | [6273.T](reports/2026-12-21/224504/6273_T.md) / [企業研究](research/6273_T.md) | SMC Corporation | 80 | 90 | 86 | 19.43 | 153.00% | 1.93 | 10.53% | 有望 |
+| US | [UBER](reports/2026-12-21/224504/UBER.md) / [企業研究](research/UBER.md) | Uber Technologies, Inc. | 100 | 50 | 82 | 35.54 | 0.00% | 4.45 | 12.33% | 有望 |
+| US | [PLTR](reports/2026-12-21/224504/PLTR.md) / [企業研究](research/PLTR.md) | Palantir Technologies Inc. | 100 | 50 | 82 | 138.95 | 0.00% | 44.42 | 40.91% | 有望 |
