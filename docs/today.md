@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-22 21:03:19 JST / 実行ID: 2026-12-22-210319</div>
+<div class="meta-line">最終更新: 2026-12-22 21:08:01 JST / 実行ID: 2026-12-22-210801</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| JP | [9104.T](reports/2026-12-22/210319/9104_T.md) / [企業研究](research/9104_T.md) | Mitsui O.S.K. Lines, Ltd. | 100 | 100 | 100 | 8.71 | 321.00% | 0.79 | 9.66% | 有望 |
-| JP | [6902.T](reports/2026-12-22/210319/6902_T.md) / [企業研究](research/6902_T.md) | DENSO Corporation | 100 | 90 | 96 | 12.93 | 380.00% | 0.99 | 8.93% | 有望 |
-| JP | [7974.T](reports/2026-12-22/210319/7974_T.md) / [企業研究](research/7974_T.md) | Nintendo Co., Ltd. | 100 | 80 | 93 | 23.85 | 281.00% | 3.55 | 15.38% | 有望 |
-| US | [TXN](reports/2026-12-22/210319/TXN.md) / [企業研究](research/TXN.md) | Texas Instruments Incorporated | 100 | 75 | 91 | 37.85 | 209.00% | 13.90 | 39.72% | 有望 |
-| JP | [8766.T](reports/2026-12-22/210319/8766_T.md) / [企業研究](research/8766_T.md) | Tokio Marine Holdings, Inc. | 100 | 75 | 91 | - | 279.00% | 2.07 | 6.32% | 有望 |
-| JP | [4307.T](reports/2026-12-22/210319/4307_T.md) / [企業研究](research/4307_T.md) | Nomura Research Institute, Ltd. | 100 | 75 | 91 | 186.02 | 129.00% | 10.69 | 5.12% | 有望 |
-| US | [AMZN](reports/2026-12-22/210319/AMZN.md) / [企業研究](research/AMZN.md) | Amazon.com, Inc. | 100 | 65 | 88 | 22.06 | 0.00% | 4.81 | 27.42% | 有望 |
-| US | [AMD](reports/2026-12-22/210319/AMD.md) / [企業研究](research/AMD.md) | Advanced Micro Devices, Inc. | 100 | 50 | 82 | 101.63 | 0.00% | 11.41 | 11.96% | 有望 |
-| US | [SHOP](reports/2026-12-22/210319/SHOP.md) / [企業研究](research/SHOP.md) | Shopify Inc. | 100 | 50 | 82 | 107.98 | 0.00% | 17.76 | 16.83% | 有望 |
-| US | [TSLA](reports/2026-12-22/210319/TSLA.md) / [企業研究](research/TSLA.md) | Tesla, Inc. | 100 | 50 | 82 | 435.73 | 0.00% | 17.36 | 3.84% | 有望 |
+| US | [NVDA](reports/2026-12-22/210801/NVDA.md) / [企業研究](research/NVDA.md) | NVIDIA Corporation | 100 | 100 | 100 | 14.49 | 73.00% | 12.18 | 117.36% | 有望 |
+| JP | [9101.T](reports/2026-12-22/210801/9101_T.md) / [企業研究](research/9101_T.md) | Nippon Yusen Kabushiki Kaisha | 100 | 100 | 100 | 9.11 | 497.00% | 0.87 | 10.24% | 有望 |
+| JP | [8411.T](reports/2026-12-22/210801/8411_T.md) / [企業研究](research/8411_T.md) | Mizuho Financial Group, Inc. | 100 | 90 | 96 | 12.69 | 272.00% | 1.63 | 13.08% | 有望 |
+| JP | [9984.T](reports/2026-12-22/210801/9984_T.md) / [企業研究](research/9984_T.md) | SoftBank Group Corp. | 100 | 90 | 96 | 19.65 | 26.00% | 1.54 | 9.76% | 有望 |
+| JP | [6367.T](reports/2026-12-22/210801/6367_T.md) / [企業研究](research/6367_T.md) | Daikin Industries,Ltd. | 100 | 80 | 93 | 23.68 | 159.00% | 2.21 | 9.78% | 有望 |
+| JP | [7267.T](reports/2026-12-22/210801/7267_T.md) / [企業研究](research/7267_T.md) | Honda Motor Co., Ltd. | 100 | 75 | 91 | - | 393.00% | 0.63 | -1.15% | 有望 |
+| US | [ABNB](reports/2026-12-22/210801/ABNB.md) / [企業研究](research/ABNB.md) | Airbnb, Inc. | 100 | 55 | 84 | 34.64 | 0.00% | 11.68 | 35.79% | 有望 |
+| US | [SNOW](reports/2026-12-22/210801/SNOW.md) / [企業研究](research/SNOW.md) | Snowflake Inc. | 100 | 50 | 82 | - | 0.00% | 75.46 | -58.23% | 有望 |
+| US | [SPOT](reports/2026-12-22/210801/SPOT.md) / [企業研究](research/SPOT.md) | Spotify Technology S.A. | 100 | 50 | 82 | 37.73 | 0.00% | 12.95 | 35.81% | 有望 |
+| US | [PANW](reports/2026-12-22/210801/PANW.md) / [企業研究](research/PANW.md) | Palo Alto Networks, Inc. | 100 | 50 | 82 | 864.70 | 0.00% | 14.08 | 2.44% | 有望 |
