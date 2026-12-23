@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-23 20:54:36 JST / 実行ID: 2026-12-23-205436</div>
+<div class="meta-line">最終更新: 2026-12-23 20:57:41 JST / 実行ID: 2026-12-23-205741</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [CRM](reports/2026-12-23/205436/CRM.md) / [企業研究](research/CRM.md) | Salesforce, Inc. | 100 | 100 | 100 | 13.69 | 111.00% | 2.99 | 19.03% | 有望 |
-| US | [QCOM](reports/2026-12-23/205436/QCOM.md) / [企業研究](research/QCOM.md) | QUALCOMM Incorporated | 100 | 100 | 100 | 12.89 | 219.00% | 5.77 | 52.81% | 有望 |
-| US | [GOOGL](reports/2026-12-23/205436/GOOGL.md) / [企業研究](research/GOOGL.md) | Alphabet Inc. | 100 | 100 | 100 | 14.98 | 31.00% | 5.40 | 44.29% | 有望 |
-| US | [ZM](reports/2026-12-23/205436/ZM.md) / [企業研究](research/ZM.md) | Zoom Communications, Inc. | 100 | 100 | 100 | 8.33 | 113.00% | 2.25 | 28.65% | 有望 |
-| JP | [7203.T](reports/2026-12-23/205436/7203_T.md) / [企業研究](research/7203_T.md) | Toyota Motor Corporation | 100 | 100 | 100 | 10.42 | 280.00% | 1.13 | 11.58% | 有望 |
-| US | [MSFT](reports/2026-12-23/205436/MSFT.md) / [企業研究](research/MSFT.md) | Microsoft Corporation | 100 | 90 | 96 | 24.01 | 89.00% | 7.26 | 34.22% | 有望 |
-| JP | [2914.T](reports/2026-12-23/205436/2914_T.md) / [企業研究](research/2914_T.md) | Japan Tobacco Inc. | 100 | 90 | 96 | 17.52 | 229.00% | 2.58 | 14.66% | 有望 |
-| JP | [4543.T](reports/2026-12-23/205436/4543_T.md) / [企業研究](research/4543_T.md) | Terumo Corporation | 100 | 75 | 91 | 35.22 | 136.00% | 2.50 | 7.49% | 有望 |
-| JP | [6098.T](reports/2026-12-23/205436/6098_T.md) / [企業研究](research/6098_T.md) | Recruit Holdings Co., Ltd. | 100 | 75 | 91 | 34.94 | 16.00% | 12.42 | 39.71% | 有望 |
-| JP | [6501.T](reports/2026-12-23/205436/6501_T.md) / [企業研究](research/6501_T.md) | Hitachi, Ltd. | 100 | 75 | 91 | 34.84 | 100.00% | 3.94 | 12.34% | 有望 |
+| US | [PEP](reports/2026-12-23/205741/PEP.md) / [企業研究](research/PEP.md) | PepsiCo, Inc. | 100 | 90 | 96 | 17.26 | 434.00% | 8.54 | 52.19% | 有望 |
+| US | [ORCL](reports/2026-12-23/205741/ORCL.md) / [企業研究](research/ORCL.md) | Oracle Corporation | 100 | 90 | 96 | 20.63 | 167.00% | 4.86 | 31.64% | 有望 |
+| JP | [9433.T](reports/2026-12-23/205741/9433_T.md) / [企業研究](research/9433_T.md) | KDDI Corporation | 100 | 90 | 96 | 15.26 | 290.00% | 2.12 | 14.51% | 有望 |
+| JP | [6273.T](reports/2026-12-23/205741/6273_T.md) / [企業研究](research/6273_T.md) | SMC Corporation | 100 | 90 | 96 | 18.95 | 153.00% | 1.88 | 10.53% | 有望 |
+| US | [AMAT](reports/2026-12-23/205741/AMAT.md) / [企業研究](research/AMAT.md) | Applied Materials, Inc. | 100 | 80 | 93 | 25.44 | 65.00% | 9.17 | 43.37% | 有望 |
+| JP | [4502.T](reports/2026-12-23/205741/4502_T.md) / [企業研究](research/4502_T.md) | Takeda Pharmaceutical Company Limited | 100 | 75 | 91 | 310.04 | 292.00% | 1.49 | 0.56% | 有望 |
+| JP | [8035.T](reports/2026-12-23/205741/8035_T.md) / [企業研究](research/8035_T.md) | Tokyo Electron Limited | 100 | 75 | 91 | 45.24 | 188.00% | 8.31 | 33.80% | 有望 |
+| JP | [4063.T](reports/2026-12-23/205741/4063_T.md) / [企業研究](research/4063_T.md) | Shin-Etsu Chemical Co., Ltd. | 90 | 80 | 88 | 20.30 | 209.00% | 2.22 | 11.75% | 有望 |
+| US | [UBER](reports/2026-12-23/205741/UBER.md) / [企業研究](research/UBER.md) | Uber Technologies, Inc. | 100 | 50 | 82 | 35.95 | 0.00% | 4.51 | 12.33% | 有望 |
+| US | [SNAP](reports/2026-12-23/205741/SNAP.md) / [企業研究](research/SNAP.md) | Snap Inc. | 100 | 50 | 82 | - | 0.00% | 4.50 | -6.78% | 有望 |
