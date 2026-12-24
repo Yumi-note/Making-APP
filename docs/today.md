@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-24 20:52:46 JST / 実行ID: 2026-12-24-205246</div>
+<div class="meta-line">最終更新: 2026-12-24 20:55:40 JST / 実行ID: 2026-12-24-205540</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [DIS](reports/2026-12-24/205246/DIS.md) / [企業研究](research/DIS.md) | The Walt Disney Company | 100 | 90 | 96 | 24.20 | 158.00% | 2.12 | 9.13% | 有望 |
-| JP | [8316.T](reports/2026-12-24/205246/8316_T.md) / [企業研究](research/8316_T.md) | Sumitomo Mitsui Financial Group, Inc. | 100 | 90 | 96 | 13.70 | 340.00% | 1.42 | 8.11% | 有望 |
-| JP | [7751.T](reports/2026-12-24/205246/7751_T.md) / [企業研究](research/7751_T.md) | Canon Inc. | 100 | 90 | 96 | 12.72 | 322.00% | 1.26 | 11.03% | 有望 |
-| JP | [6758.T](reports/2026-12-24/205246/6758_T.md) / [企業研究](research/6758_T.md) | Sony Group Corporation | 100 | 80 | 93 | 20.19 | 82.00% | 2.91 | 15.05% | 有望 |
-| JP | [4568.T](reports/2026-12-24/205246/4568_T.md) / [企業研究](research/4568_T.md) | Daiichi Sankyo Company, Limited | 100 | 80 | 93 | 20.01 | 332.00% | 3.17 | 17.59% | 有望 |
-| US | [ADBE](reports/2026-12-24/205246/ADBE.md) / [企業研究](research/ADBE.md) | Adobe Inc. | 100 | 75 | 91 | 11.46 | 0.00% | 6.66 | 61.33% | 有望 |
-| US | [CSCO](reports/2026-12-24/205246/CSCO.md) / [企業研究](research/CSCO.md) | Cisco Systems, Inc. | 100 | 75 | 91 | 35.43 | 134.00% | 10.16 | 30.38% | 有望 |
-| US | [INTC](reports/2026-12-24/205246/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.64 | -9.62% | 有望 |
-| US | [SHOP](reports/2026-12-24/205246/SHOP.md) / [企業研究](research/SHOP.md) | Shopify Inc. | 100 | 50 | 82 | 110.42 | 0.00% | 18.16 | 16.83% | 有望 |
-| JP | [9020.T](reports/2026-12-24/205246/9020_T.md) / [企業研究](research/9020_T.md) | East Japan Railway Company | 40 | 90 | 66 | 18.67 | 217.00% | 1.45 | 8.22% | 監視 |
+| US | [PYPL](reports/2026-12-24/205540/PYPL.md) / [企業研究](research/PYPL.md) | PayPal Holdings, Inc. | 100 | 100 | 100 | 10.91 | 103.00% | 2.46 | 23.82% | 有望 |
+| JP | [9104.T](reports/2026-12-24/205540/9104_T.md) / [企業研究](research/9104_T.md) | Mitsui O.S.K. Lines, Ltd. | 100 | 100 | 100 | 8.80 | 304.00% | 0.80 | 9.66% | 有望 |
+| JP | [1605.T](reports/2026-12-24/205540/1605_T.md) / [企業研究](research/1605_T.md) | Inpex Corporation | 100 | 100 | 100 | 7.75 | 331.00% | 0.78 | 11.17% | 有望 |
+| JP | [6902.T](reports/2026-12-24/205540/6902_T.md) / [企業研究](research/6902_T.md) | DENSO Corporation | 100 | 90 | 96 | 13.21 | 363.00% | 1.01 | 8.93% | 有望 |
+| JP | [9432.T](reports/2026-12-24/205540/9432_T.md) / [企業研究](research/9432_T.md) | NTT, Inc. | 100 | 90 | 96 | 15.73 | 302.00% | 1.47 | 9.75% | 有望 |
+| US | [META](reports/2026-12-24/205540/META.md) / [企業研究](research/META.md) | Meta Platforms, Inc. | 100 | 80 | 93 | 25.14 | 30.00% | 6.91 | 32.26% | 有望 |
+| JP | [7974.T](reports/2026-12-24/205540/7974_T.md) / [企業研究](research/7974_T.md) | Nintendo Co., Ltd. | 100 | 80 | 93 | 24.24 | 274.00% | 3.61 | 15.38% | 有望 |
+| US | [AVGO](reports/2026-12-24/205540/AVGO.md) / [企業研究](research/AVGO.md) | Broadcom Inc. | 100 | 75 | 91 | 42.79 | 74.00% | 16.94 | 46.92% | 有望 |
+| US | [TWLO](reports/2026-12-24/205540/TWLO.md) / [企業研究](research/TWLO.md) | Twilio Inc. | 100 | 65 | 88 | 21.23 | 0.00% | 2.97 | 14.92% | 有望 |
+| US | [ABNB](reports/2026-12-24/205540/ABNB.md) / [企業研究](research/ABNB.md) | Airbnb, Inc. | 100 | 55 | 84 | 34.77 | 0.00% | 11.68 | 35.79% | 有望 |
