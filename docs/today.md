@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-23 20:57:41 JST / 実行ID: 2026-12-23-205741</div>
+<div class="meta-line">最終更新: 2026-12-24 20:52:46 JST / 実行ID: 2026-12-24-205246</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [PEP](reports/2026-12-23/205741/PEP.md) / [企業研究](research/PEP.md) | PepsiCo, Inc. | 100 | 90 | 96 | 17.26 | 434.00% | 8.54 | 52.19% | 有望 |
-| US | [ORCL](reports/2026-12-23/205741/ORCL.md) / [企業研究](research/ORCL.md) | Oracle Corporation | 100 | 90 | 96 | 20.63 | 167.00% | 4.86 | 31.64% | 有望 |
-| JP | [9433.T](reports/2026-12-23/205741/9433_T.md) / [企業研究](research/9433_T.md) | KDDI Corporation | 100 | 90 | 96 | 15.26 | 290.00% | 2.12 | 14.51% | 有望 |
-| JP | [6273.T](reports/2026-12-23/205741/6273_T.md) / [企業研究](research/6273_T.md) | SMC Corporation | 100 | 90 | 96 | 18.95 | 153.00% | 1.88 | 10.53% | 有望 |
-| US | [AMAT](reports/2026-12-23/205741/AMAT.md) / [企業研究](research/AMAT.md) | Applied Materials, Inc. | 100 | 80 | 93 | 25.44 | 65.00% | 9.17 | 43.37% | 有望 |
-| JP | [4502.T](reports/2026-12-23/205741/4502_T.md) / [企業研究](research/4502_T.md) | Takeda Pharmaceutical Company Limited | 100 | 75 | 91 | 310.04 | 292.00% | 1.49 | 0.56% | 有望 |
-| JP | [8035.T](reports/2026-12-23/205741/8035_T.md) / [企業研究](research/8035_T.md) | Tokyo Electron Limited | 100 | 75 | 91 | 45.24 | 188.00% | 8.31 | 33.80% | 有望 |
-| JP | [4063.T](reports/2026-12-23/205741/4063_T.md) / [企業研究](research/4063_T.md) | Shin-Etsu Chemical Co., Ltd. | 90 | 80 | 88 | 20.30 | 209.00% | 2.22 | 11.75% | 有望 |
-| US | [UBER](reports/2026-12-23/205741/UBER.md) / [企業研究](research/UBER.md) | Uber Technologies, Inc. | 100 | 50 | 82 | 35.95 | 0.00% | 4.51 | 12.33% | 有望 |
-| US | [SNAP](reports/2026-12-23/205741/SNAP.md) / [企業研究](research/SNAP.md) | Snap Inc. | 100 | 50 | 82 | - | 0.00% | 4.50 | -6.78% | 有望 |
+| US | [DIS](reports/2026-12-24/205246/DIS.md) / [企業研究](research/DIS.md) | The Walt Disney Company | 100 | 90 | 96 | 24.20 | 158.00% | 2.12 | 9.13% | 有望 |
+| JP | [8316.T](reports/2026-12-24/205246/8316_T.md) / [企業研究](research/8316_T.md) | Sumitomo Mitsui Financial Group, Inc. | 100 | 90 | 96 | 13.70 | 340.00% | 1.42 | 8.11% | 有望 |
+| JP | [7751.T](reports/2026-12-24/205246/7751_T.md) / [企業研究](research/7751_T.md) | Canon Inc. | 100 | 90 | 96 | 12.72 | 322.00% | 1.26 | 11.03% | 有望 |
+| JP | [6758.T](reports/2026-12-24/205246/6758_T.md) / [企業研究](research/6758_T.md) | Sony Group Corporation | 100 | 80 | 93 | 20.19 | 82.00% | 2.91 | 15.05% | 有望 |
+| JP | [4568.T](reports/2026-12-24/205246/4568_T.md) / [企業研究](research/4568_T.md) | Daiichi Sankyo Company, Limited | 100 | 80 | 93 | 20.01 | 332.00% | 3.17 | 17.59% | 有望 |
+| US | [ADBE](reports/2026-12-24/205246/ADBE.md) / [企業研究](research/ADBE.md) | Adobe Inc. | 100 | 75 | 91 | 11.46 | 0.00% | 6.66 | 61.33% | 有望 |
+| US | [CSCO](reports/2026-12-24/205246/CSCO.md) / [企業研究](research/CSCO.md) | Cisco Systems, Inc. | 100 | 75 | 91 | 35.43 | 134.00% | 10.16 | 30.38% | 有望 |
+| US | [INTC](reports/2026-12-24/205246/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.64 | -9.62% | 有望 |
+| US | [SHOP](reports/2026-12-24/205246/SHOP.md) / [企業研究](research/SHOP.md) | Shopify Inc. | 100 | 50 | 82 | 110.42 | 0.00% | 18.16 | 16.83% | 有望 |
+| JP | [9020.T](reports/2026-12-24/205246/9020_T.md) / [企業研究](research/9020_T.md) | East Japan Railway Company | 40 | 90 | 66 | 18.67 | 217.00% | 1.45 | 8.22% | 監視 |
