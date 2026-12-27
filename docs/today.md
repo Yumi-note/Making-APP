@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-27 20:09:24 JST / 実行ID: 2026-12-27-200924</div>
+<div class="meta-line">最終更新: 2026-12-27 20:15:00 JST / 実行ID: 2026-12-27-201500</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [MU](reports/2026-12-27/200924/MU.md) / [企業研究](research/MU.md) | Micron Technology, Inc. | 100 | 100 | 100 | 6.86 | 8.00% | 4.68 | 104.48% | 有望 |
-| US | [PEP](reports/2026-12-27/200924/PEP.md) / [企業研究](research/PEP.md) | PepsiCo, Inc. | 100 | 90 | 96 | 17.85 | 417.00% | 8.68 | 52.19% | 有望 |
-| JP | [2914.T](reports/2026-12-27/200924/2914_T.md) / [企業研究](research/2914_T.md) | Japan Tobacco Inc. | 100 | 90 | 96 | 17.98 | 221.00% | 2.65 | 14.66% | 有望 |
-| JP | [3382.T](reports/2026-12-27/200924/3382_T.md) / [企業研究](research/3382_T.md) | Seven & i Holdings Co., Ltd. | 100 | 90 | 96 | 18.09 | 265.00% | 1.39 | 8.08% | 有望 |
-| US | [META](reports/2026-12-27/200924/META.md) / [企業研究](research/META.md) | Meta Platforms, Inc. | 100 | 80 | 93 | 25.14 | 29.00% | 6.91 | 32.26% | 有望 |
-| JP | [8766.T](reports/2026-12-27/200924/8766_T.md) / [企業研究](research/8766_T.md) | Tokio Marine Holdings, Inc. | 100 | 75 | 91 | - | 269.00% | 2.08 | 6.32% | 有望 |
-| JP | [6098.T](reports/2026-12-27/200924/6098_T.md) / [企業研究](research/6098_T.md) | Recruit Holdings Co., Ltd. | 100 | 75 | 91 | 34.90 | 16.00% | 12.40 | 39.71% | 有望 |
-| JP | [4307.T](reports/2026-12-27/200924/4307_T.md) / [企業研究](research/4307_T.md) | Nomura Research Institute, Ltd. | 100 | 75 | 91 | 192.27 | 121.00% | 11.05 | 5.12% | 有望 |
-| US | [AMZN](reports/2026-12-27/200924/AMZN.md) / [企業研究](research/AMZN.md) | Amazon.com, Inc. | 100 | 65 | 88 | 22.17 | 0.00% | 4.83 | 27.42% | 有望 |
-| US | [SHOP](reports/2026-12-27/200924/SHOP.md) / [企業研究](research/SHOP.md) | Shopify Inc. | 100 | 50 | 82 | 110.42 | 0.00% | 18.16 | 16.83% | 有望 |
+| US | [ZM](reports/2026-12-27/201500/ZM.md) / [企業研究](research/ZM.md) | Zoom Communications, Inc. | 100 | 100 | 100 | 8.37 | 113.00% | 2.26 | 28.65% | 有望 |
+| JP | [7203.T](reports/2026-12-27/201500/7203_T.md) / [企業研究](research/7203_T.md) | Toyota Motor Corporation | 100 | 100 | 100 | 10.26 | 282.00% | 1.11 | 11.58% | 有望 |
+| US | [MSFT](reports/2026-12-27/201500/MSFT.md) / [企業研究](research/MSFT.md) | Microsoft Corporation | 100 | 90 | 96 | 24.35 | 84.00% | 7.37 | 34.22% | 有望 |
+| US | [GOOGL](reports/2026-12-27/201500/GOOGL.md) / [企業研究](research/GOOGL.md) | Alphabet Inc. | 100 | 90 | 96 | 15.30 | 30.00% | 5.46 | 44.29% | 有望 |
+| US | [ORCL](reports/2026-12-27/201500/ORCL.md) / [企業研究](research/ORCL.md) | Oracle Corporation | 100 | 90 | 96 | 20.48 | 167.00% | 4.94 | 31.64% | 有望 |
+| JP | [9433.T](reports/2026-12-27/201500/9433_T.md) / [企業研究](research/9433_T.md) | KDDI Corporation | 100 | 90 | 96 | 15.40 | 290.00% | 2.14 | 14.51% | 有望 |
+| JP | [6902.T](reports/2026-12-27/201500/6902_T.md) / [企業研究](research/6902_T.md) | DENSO Corporation | 100 | 90 | 96 | 13.24 | 355.00% | 1.02 | 8.93% | 有望 |
+| US | [AVGO](reports/2026-12-27/201500/AVGO.md) / [企業研究](research/AVGO.md) | Broadcom Inc. | 100 | 75 | 91 | 42.79 | 72.00% | 16.94 | 46.92% | 有望 |
+| JP | [6594.T](reports/2026-12-27/201500/6594_T.md) / [企業研究](research/6594_T.md) | Nidec Corporation | 100 | 50 | 82 | 37.99 | 0.00% | 2.77 | -41.68% | 有望 |
+| JP | [9020.T](reports/2026-12-27/201500/9020_T.md) / [企業研究](research/9020_T.md) | East Japan Railway Company | 40 | 90 | 66 | 18.70 | 216.00% | 1.46 | 8.22% | 監視 |
