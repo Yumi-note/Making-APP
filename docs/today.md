@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-27 20:01:44 JST / 実行ID: 2026-12-27-200144</div>
+<div class="meta-line">最終更新: 2026-12-27 20:09:24 JST / 実行ID: 2026-12-27-200924</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [CRM](reports/2026-12-27/200144/CRM.md) / [企業研究](research/CRM.md) | Salesforce, Inc. | 100 | 100 | 100 | 13.96 | 112.00% | 3.04 | 19.03% | 有望 |
-| JP | [1605.T](reports/2026-12-27/200144/1605_T.md) / [企業研究](research/1605_T.md) | Inpex Corporation | 100 | 100 | 100 | 7.76 | 331.00% | 0.79 | 11.17% | 有望 |
-| JP | [9432.T](reports/2026-12-27/200144/9432_T.md) / [企業研究](research/9432_T.md) | NTT, Inc. | 100 | 90 | 96 | 15.90 | 296.00% | 1.49 | 9.75% | 有望 |
-| JP | [8316.T](reports/2026-12-27/200144/8316_T.md) / [企業研究](research/8316_T.md) | Sumitomo Mitsui Financial Group, Inc. | 100 | 90 | 96 | 13.58 | 340.00% | 1.41 | 8.11% | 有望 |
-| JP | [7974.T](reports/2026-12-27/200144/7974_T.md) / [企業研究](research/7974_T.md) | Nintendo Co., Ltd. | 100 | 80 | 93 | 24.55 | 268.00% | 3.65 | 15.38% | 有望 |
-| US | [TXN](reports/2026-12-27/200144/TXN.md) / [企業研究](research/TXN.md) | Texas Instruments Incorporated | 100 | 75 | 91 | 38.09 | 207.00% | 13.99 | 39.72% | 有望 |
-| JP | [8035.T](reports/2026-12-27/200144/8035_T.md) / [企業研究](research/8035_T.md) | Tokyo Electron Limited | 100 | 75 | 91 | 45.02 | 194.00% | 8.27 | 33.80% | 有望 |
-| US | [TWLO](reports/2026-12-27/200144/TWLO.md) / [企業研究](research/TWLO.md) | Twilio Inc. | 100 | 65 | 88 | 21.23 | 0.00% | 2.97 | 14.92% | 有望 |
-| US | [NFLX](reports/2026-12-27/200144/NFLX.md) / [企業研究](research/NFLX.md) | Netflix, Inc. | 100 | 65 | 88 | 18.96 | 0.00% | 9.20 | 53.46% | 有望 |
-| US | [INTC](reports/2026-12-27/200144/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.64 | -9.62% | 有望 |
+| US | [MU](reports/2026-12-27/200924/MU.md) / [企業研究](research/MU.md) | Micron Technology, Inc. | 100 | 100 | 100 | 6.86 | 8.00% | 4.68 | 104.48% | 有望 |
+| US | [PEP](reports/2026-12-27/200924/PEP.md) / [企業研究](research/PEP.md) | PepsiCo, Inc. | 100 | 90 | 96 | 17.85 | 417.00% | 8.68 | 52.19% | 有望 |
+| JP | [2914.T](reports/2026-12-27/200924/2914_T.md) / [企業研究](research/2914_T.md) | Japan Tobacco Inc. | 100 | 90 | 96 | 17.98 | 221.00% | 2.65 | 14.66% | 有望 |
+| JP | [3382.T](reports/2026-12-27/200924/3382_T.md) / [企業研究](research/3382_T.md) | Seven & i Holdings Co., Ltd. | 100 | 90 | 96 | 18.09 | 265.00% | 1.39 | 8.08% | 有望 |
+| US | [META](reports/2026-12-27/200924/META.md) / [企業研究](research/META.md) | Meta Platforms, Inc. | 100 | 80 | 93 | 25.14 | 29.00% | 6.91 | 32.26% | 有望 |
+| JP | [8766.T](reports/2026-12-27/200924/8766_T.md) / [企業研究](research/8766_T.md) | Tokio Marine Holdings, Inc. | 100 | 75 | 91 | - | 269.00% | 2.08 | 6.32% | 有望 |
+| JP | [6098.T](reports/2026-12-27/200924/6098_T.md) / [企業研究](research/6098_T.md) | Recruit Holdings Co., Ltd. | 100 | 75 | 91 | 34.90 | 16.00% | 12.40 | 39.71% | 有望 |
+| JP | [4307.T](reports/2026-12-27/200924/4307_T.md) / [企業研究](research/4307_T.md) | Nomura Research Institute, Ltd. | 100 | 75 | 91 | 192.27 | 121.00% | 11.05 | 5.12% | 有望 |
+| US | [AMZN](reports/2026-12-27/200924/AMZN.md) / [企業研究](research/AMZN.md) | Amazon.com, Inc. | 100 | 65 | 88 | 22.17 | 0.00% | 4.83 | 27.42% | 有望 |
+| US | [SHOP](reports/2026-12-27/200924/SHOP.md) / [企業研究](research/SHOP.md) | Shopify Inc. | 100 | 50 | 82 | 110.42 | 0.00% | 18.16 | 16.83% | 有望 |
