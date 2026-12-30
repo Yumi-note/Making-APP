@@ -2,7 +2,7 @@
 
 <div class="purpose">このページの目的: 毎日の最終候補10銘柄を、ニュース材料と割安性で素早く比較する。</div>
 
-<div class="meta-line">最終更新: 2026-12-29 21:56:08 JST / 実行ID: 2026-12-29-215608</div>
+<div class="meta-line">最終更新: 2026-12-30 21:40:48 JST / 実行ID: 2026-12-30-214048</div>
 
 ## 画面遷移ガイド
 
@@ -21,13 +21,13 @@
 
 | 市場 | 銘柄 | 企業名 | News | Value | 総合 | PER | 配当利回り | PBR | ROE | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| US | [QCOM](reports/2026-12-29/215608/QCOM.md) / [企業研究](research/QCOM.md) | QUALCOMM Incorporated | 100 | 100 | 100 | 12.84 | 224.00% | 5.75 | 52.81% | 有望 |
-| JP | [1605.T](reports/2026-12-29/215608/1605_T.md) / [企業研究](research/1605_T.md) | Inpex Corporation | 100 | 100 | 100 | 7.76 | 330.00% | 0.79 | 11.17% | 有望 |
-| US | [DIS](reports/2026-12-29/215608/DIS.md) / [企業研究](research/DIS.md) | The Walt Disney Company | 100 | 90 | 96 | 23.90 | 148.00% | 2.11 | 9.13% | 有望 |
-| US | [IBM](reports/2026-12-29/215608/IBM.md) / [企業研究](research/IBM.md) | International Business Machines Corporation | 100 | 90 | 96 | 24.28 | 240.00% | 7.57 | 34.77% | 有望 |
-| JP | [8316.T](reports/2026-12-29/215608/8316_T.md) / [企業研究](research/8316_T.md) | Sumitomo Mitsui Financial Group, Inc. | 100 | 90 | 96 | 13.82 | 336.00% | 1.44 | 8.11% | 有望 |
-| JP | [6367.T](reports/2026-12-29/215608/6367_T.md) / [企業研究](research/6367_T.md) | Daikin Industries,Ltd. | 100 | 80 | 93 | 23.40 | 158.00% | 2.19 | 9.78% | 有望 |
-| JP | [7974.T](reports/2026-12-29/215608/7974_T.md) / [企業研究](research/7974_T.md) | Nintendo Co., Ltd. | 100 | 80 | 93 | 24.80 | 269.00% | 3.69 | 15.38% | 有望 |
-| JP | [6501.T](reports/2026-12-29/215608/6501_T.md) / [企業研究](research/6501_T.md) | Hitachi, Ltd. | 100 | 75 | 91 | 35.80 | 100.00% | 4.05 | 12.34% | 有望 |
-| US | [INTC](reports/2026-12-29/215608/INTC.md) / [企業研究](research/INTC.md) | Intel Corporation | 100 | 50 | 82 | - | 0.00% | 2.66 | -9.62% | 有望 |
-| US | [PANW](reports/2026-12-29/215608/PANW.md) / [企業研究](research/PANW.md) | Palo Alto Networks, Inc. | 100 | 50 | 82 | 890.72 | 0.00% | 14.51 | 2.44% | 有望 |
+| US | [PYPL](reports/2026-12-30/214048/PYPL.md) / [企業研究](research/PYPL.md) | PayPal Holdings, Inc. | 100 | 100 | 100 | 10.66 | 99.00% | 2.40 | 23.82% | 有望 |
+| JP | [9104.T](reports/2026-12-30/214048/9104_T.md) / [企業研究](research/9104_T.md) | Mitsui O.S.K. Lines, Ltd. | 100 | 100 | 100 | 3.22 | 291.00% | 0.29 | 9.66% | 有望 |
+| JP | [2914.T](reports/2026-12-30/214048/2914_T.md) / [企業研究](research/2914_T.md) | Japan Tobacco Inc. | 100 | 90 | 96 | 18.06 | 223.00% | 2.66 | 14.66% | 有望 |
+| JP | [9432.T](reports/2026-12-30/214048/9432_T.md) / [企業研究](research/9432_T.md) | NTT, Inc. | 100 | 90 | 96 | 16.33 | 296.00% | 1.53 | 9.75% | 有望 |
+| US | [ADBE](reports/2026-12-30/214048/ADBE.md) / [企業研究](research/ADBE.md) | Adobe Inc. | 100 | 75 | 91 | 11.04 | 0.00% | 6.42 | 61.33% | 有望 |
+| JP | [4543.T](reports/2026-12-30/214048/4543_T.md) / [企業研究](research/4543_T.md) | Terumo Corporation | 100 | 75 | 91 | 35.67 | 131.00% | 2.54 | 7.49% | 有望 |
+| JP | [8035.T](reports/2026-12-30/214048/8035_T.md) / [企業研究](research/8035_T.md) | Tokyo Electron Limited | 100 | 75 | 91 | 45.66 | 190.00% | 8.39 | 33.80% | 有望 |
+| US | [NFLX](reports/2026-12-30/214048/NFLX.md) / [企業研究](research/NFLX.md) | Netflix, Inc. | 100 | 65 | 88 | 18.00 | 0.00% | 8.73 | 53.46% | 有望 |
+| US | [SNAP](reports/2026-12-30/214048/SNAP.md) / [企業研究](research/SNAP.md) | Snap Inc. | 100 | 50 | 82 | - | 0.00% | 4.54 | -6.78% | 有望 |
+| US | [SHOP](reports/2026-12-30/214048/SHOP.md) / [企業研究](research/SHOP.md) | Shopify Inc. | 100 | 50 | 82 | 108.01 | 0.00% | 17.76 | 16.83% | 有望 |
